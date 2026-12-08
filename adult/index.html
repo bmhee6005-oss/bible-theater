@@ -1924,7 +1924,7 @@
   });
   readerPrevBtn.addEventListener("click", () => moveChapter(-1));
   readerNextBtn.addEventListener("click", () => moveChapter(1));
-  readerStageBtn.addEventListener("click", () => jumpToStage(readerPos.bi, readerPos.ci, readerPos.target || 1));
+  if (readerStageBtn) readerStageBtn.addEventListener("click", () => jumpToStage(readerPos.bi, readerPos.ci, readerPos.target || 1));
   document.addEventListener("keydown", e => {
     if (e.key === "Escape" && finderEl.classList.contains("open")) closeFinder();
   });

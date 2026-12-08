@@ -1978,7 +1978,7 @@
   });
   readerPrevBtn.addEventListener("click", function () { moveChapter(-1); });
   readerNextBtn.addEventListener("click", function () { moveChapter(1); });
-  readerStageBtn.addEventListener("click", function () { jumpToStage(readerPos.bi, readerPos.ci, readerPos.target || 1); });
+  if (readerStageBtn) readerStageBtn.addEventListener("click", function () { jumpToStage(readerPos.bi, readerPos.ci, readerPos.target || 1); });
   document.addEventListener("keydown", function (e) {
     if (e.key === "Escape" && finderEl.classList.contains("open")) closeFinder();
   });

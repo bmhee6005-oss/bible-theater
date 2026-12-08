@@ -1902,7 +1902,7 @@
     let html = '<div class="bp-note">🎬 표시가 있는 책은 그림과 목소리가 들어 있어요.</div><div class="bp-grid-books">';
     for (const { b, bi } of list) {
       const hs = bookHasStage(bi);
-      html += '<button class="bp-book' + (hs ? ' has-stage' : '') + '" type="button" data-bi="' + bi + '"><span>' + b.name + '</span><small>' + (hs ? '🎬 ' : '') + b.chapters.length + (bi === 18 ? '편' : '장') + '</small></button>';
+      html += '<button class="bp-book' + (hs ? ' has-stage' : '') + '" type="button" data-bi="' + bi + '"><span>' + b.n + '</span><small>' + (hs ? '🎬 ' : '') + b.c.length + (bi === 18 ? '편' : '장') + '</small></button>';
     }
     html += '</div>';
     bpBody.innerHTML = html;
@@ -1916,10 +1916,10 @@
     const data = getBible();
     const b = data.books[bi];
     const unit = bi === 18 ? "편" : "장";
-    bpTitle.textContent = b.name + " · 장 고르기";
+    bpTitle.textContent = b.n + " · 장 고르기";
     const curMeta = STAGE_META[curBook] || STAGE_META.gen1;
     let html = '<div class="bp-note">🎬 장은 말씀극장(그림·목소리)으로, 나머지 장은 읽기로 바로 열려요.</div><div class="bp-grid-chaps">';
-    for (let ci = 0; ci < b.chapters.length; ci++) {
+    for (let ci = 0; ci < b.c.length; ci++) {
       const sk = stageKeyFor(bi, ci);
       const isCur = (curMeta.bi === bi && curMeta.ci === ci);
       html += '<button class="bp-chap' + (sk ? ' has-stage' : '') + (isCur ? ' current' : '') + '" type="button" data-ci="' + ci + '">' + (sk ? '🎬 ' : '') + (ci + 1) + unit + '</button>';

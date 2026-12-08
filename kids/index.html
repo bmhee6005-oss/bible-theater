@@ -1373,108 +1373,9 @@
     idx = loadVerseIndex(book);
     localStorage.setItem(KEY.book, book);
     
-  // ── 66권 · 장 바둑판 선택기 ──
-  const STAGE_META = {
-    gen1: { bi: 0, ci: 0, bookName: "창세기", chapLabel: "1장", sub: "31절" },
-    gen2: { bi: 0, ci: 1, bookName: "창세기", chapLabel: "2장", sub: "25절" },
-    ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
-  };
-  function updateNavPills() {
-    const m = STAGE_META[book] || STAGE_META.gen1;
-    const pb = document.getElementById("pickBookBtn");
-    const pc = document.getElementById("pickChapBtn");
-    if (pb) { pb.innerHTML = "📖 " + m.bookName + " ▾"; pb.dataset.bpReady = "1"; }
-    if (pc) pc.innerHTML = "🎬 " + m.chapLabel + " ▾ <span class=\"book-sub\">" + m.sub + "</span>";
-  }
-  const bpBackdrop = document.getElementById("bpBackdrop");
-  const bpBody = document.getElementById("bpBody");
-  const bpTitle = document.getElementById("bpTitle");
-  const bpTabs = document.getElementById("bpTabs");
-  const bpBackBtn = document.getElementById("bpBackBtn");
-  const bpCloseBtn = document.getElementById("bpCloseBtn");
-  let bpTab = "all";
-  let bpSelectedBi = null;
-
-  function bookHasStage(bi) {
-    return Object.values(STAGE_META).some(m => m.bi === bi);
-  }
-  function renderBpBooks() {
-    bpSelectedBi = null;
-    bpBackBtn.style.display = "none";
-    bpTabs.style.display = "grid";
-    bpTitle.textContent = "성경 66권 고르기";
-    const data = bible();
-    if (!data) { bpBody.innerHTML = "<p>성경 데이터를 불러오는 중입니다.</p>"; return; }
-    let list = data.books.map((b, bi) => ({ b, bi }));
-    if (bpTab === "ot") list = list.filter(x => x.bi < 39);
-    else if (bpTab === "nt") list = list.filter(x => x.bi >= 39);
-    else if (bpTab === "stage") list = list.filter(x => bookHasStage(x.bi));
-
-    let html = '<div class="bp-note">🎬 표시가 있는 책은 그림과 목소리가 들어 있어요.</div><div class="bp-grid-books">';
-    for (const { b, bi } of list) {
-      const hs = bookHasStage(bi);
-      html += '<button class="bp-book' + (hs ? ' has-stage' : '') + '" type="button" data-bi="' + bi + '"><span>' + b.name + '</span><small>' + (hs ? '🎬 ' : '') + b.chapters.length + (bi === 18 ? '편' : '장') + '</small></button>';
-    }
-    html += '</div>';
-    bpBody.innerHTML = html;
-    bpBody.querySelectorAll(".bp-book").forEach(btn => {
-      btn.addEventListener("click", () => renderBpChaps(parseInt(btn.dataset.bi, 10)));
-    });
-  }
-  function renderBpChaps(bi) {
-    bpSelectedBi = bi;
-    bpBackBtn.style.display = "inline-block";
-    bpTabs.style.display = "none";
-    const data = bible();
-    const b = data.books[bi];
-    const unit = bi === 18 ? "편" : "장";
-    bpTitle.textContent = b.name + " · 장 고르기";
-    const curMeta = STAGE_META[book] || STAGE_META.gen1;
-    let html = '<div class="bp-note">🎬 장은 말씀극장(그림·목소리)으로, 나머지 장은 읽기로 바로 열려요.</div><div class="bp-grid-chaps">';
-    for (let ci = 0; ci < b.chapters.length; ci++) {
-      const sk = stageKeyFor(bi, ci);
-      const isCur = (curMeta.bi === bi && curMeta.ci === ci);
-      html += '<button class="bp-chap' + (sk ? ' has-stage' : '') + (isCur ? ' current' : '') + '" type="button" data-ci="' + ci + '">' + (sk ? '🎬 ' : '') + (ci + 1) + unit + '</button>';
-    }
-    html += '</div>';
-    bpBody.innerHTML = html;
-    bpBody.querySelectorAll(".bp-chap").forEach(btn => {
-      btn.addEventListener("click", () => {
-        const ci = parseInt(btn.dataset.ci, 10);
-        closeBp();
-        openRef(bi, ci, 1);
-      });
-    });
-  }
-  function openBp(mode) {
-    const curMeta = STAGE_META[book] || STAGE_META.gen1;
-    if (mode === "chapters") renderBpChaps(curMeta.bi);
-    else renderBpBooks();
-    bpBackdrop.classList.add("open");
-    bpBackdrop.setAttribute("aria-hidden", "false");
-  }
-  function closeBp() {
-    bpBackdrop.classList.remove("open");
-    bpBackdrop.setAttribute("aria-hidden", "true");
-  }
-  document.getElementById("pickBookBtn").addEventListener("click", () => openBp("books"));
-  document.getElementById("pickChapBtn").addEventListener("click", () => openBp("chapters"));
-  bpCloseBtn.addEventListener("click", closeBp);
-  bpBackBtn.addEventListener("click", renderBpBooks);
-  bpBackdrop.addEventListener("click", (e) => { if (e.target === bpBackdrop) closeBp(); });
-  bpTabs.querySelectorAll(".bp-tab").forEach(tab => {
-    tab.addEventListener("click", () => {
-      bpTabs.querySelectorAll(".bp-tab").forEach(t => t.classList.remove("active"));
-      tab.classList.add("active");
-      bpTab = tab.dataset.tab;
-      renderBpBooks();
-    });
-  });
-  updateNavPills();
-
   applySettings();
     render();
-    if (typeof updateNavPills === 'function') updateNavPills();
+    if (window.__hlUpdatePills) window.__hlUpdatePills(nextBook);
   }
 
   prevBtn.addEventListener("click", function () { goTo(idx - 1); });
@@ -1528,6 +1429,7 @@
   var KRV_CACHE = null;
   var PLACEHOLDER_RE = /^\((?:\d+절에 포함되어 있음|없음)\)$/;
 
+  window.__hlBible = bible;
   function bible() {
     if (KRV_CACHE) return KRV_CACHE;
     var holder = document.getElementById("krvData");
@@ -1691,6 +1593,7 @@
     return true;
   }
 
+  window.__hlOpenRef = openRef;
   function openRef(bi, ci, vi) {
     if (stageKeyFor(bi, ci)) { jumpToStage(bi, ci, vi); return; }
     openChapter(bi, ci, vi || 0);
@@ -1989,5 +1892,129 @@
 })();
 
 </script>
+
+<script>
+(function(){
+  const STAGE_META = {
+    gen1: { bi: 0, ci: 0, bookName: "창세기", chapLabel: "1장", sub: "31절" },
+    gen2: { bi: 0, ci: 1, bookName: "창세기", chapLabel: "2장", sub: "25절" },
+    ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
+  };
+  let curBook = "gen1";
+  let bpTab = "all";
+  let bpCache = null;
+
+  function getBible() {
+    if (bpCache) return bpCache;
+    if (window.__hlBible) {
+      const b = window.__hlBible();
+      if (b) { bpCache = b; return b; }
+    }
+    const el = document.getElementById("krvData");
+    if (el && el.textContent) {
+      try { bpCache = JSON.parse(el.textContent); return bpCache; } catch(e) {}
+    }
+    return null;
+  }
+  function stageKeyFor(bi, ci) {
+    if (bi === 0 && ci === 0) return "gen1";
+    if (bi === 0 && ci === 1) return "gen2";
+    if (bi === 18 && ci === 22) return "ps23";
+    return null;
+  }
+  function updateNavPills(bk) {
+    if (bk) curBook = bk;
+    const m = STAGE_META[curBook] || STAGE_META.gen1;
+    const pb = document.getElementById("pickBookBtn");
+    const pc = document.getElementById("pickChapBtn");
+    if (pb) pb.innerHTML = "📖 " + m.bookName + " ▾";
+    if (pc) pc.innerHTML = "🎬 " + m.chapLabel + " ▾ <span class=\"book-sub\">" + m.sub + "</span>";
+  }
+  window.__hlUpdatePills = updateNavPills;
+
+  const bpBackdrop = document.getElementById("bpBackdrop");
+  const bpBody = document.getElementById("bpBody");
+  const bpTitle = document.getElementById("bpTitle");
+  const bpTabs = document.getElementById("bpTabs");
+  const bpBackBtn = document.getElementById("bpBackBtn");
+  const bpCloseBtn = document.getElementById("bpCloseBtn");
+
+  function bookHasStage(bi) {
+    return Object.values(STAGE_META).some(m => m.bi === bi);
+  }
+  function renderBpBooks() {
+    bpBackBtn.style.display = "none";
+    bpTabs.style.display = "grid";
+    bpTitle.textContent = "성경 66권 고르기";
+    const data = getBible();
+    if (!data) { bpBody.innerHTML = "<p>성경 데이터를 불러오는 중입니다.</p>"; return; }
+    let list = data.books.map((b, bi) => ({ b, bi }));
+    if (bpTab === "ot") list = list.filter(x => x.bi < 39);
+    else if (bpTab === "nt") list = list.filter(x => x.bi >= 39);
+    else if (bpTab === "stage") list = list.filter(x => bookHasStage(x.bi));
+
+    let html = '<div class="bp-note">🎬 표시가 있는 책은 그림과 목소리가 들어 있어요.</div><div class="bp-grid-books">';
+    for (const { b, bi } of list) {
+      const hs = bookHasStage(bi);
+      html += '<button class="bp-book' + (hs ? ' has-stage' : '') + '" type="button" data-bi="' + bi + '"><span>' + b.name + '</span><small>' + (hs ? '🎬 ' : '') + b.chapters.length + (bi === 18 ? '편' : '장') + '</small></button>';
+    }
+    html += '</div>';
+    bpBody.innerHTML = html;
+    bpBody.querySelectorAll(".bp-book").forEach(btn => {
+      btn.addEventListener("click", () => renderBpChaps(parseInt(btn.dataset.bi, 10)));
+    });
+  }
+  function renderBpChaps(bi) {
+    bpBackBtn.style.display = "inline-block";
+    bpTabs.style.display = "none";
+    const data = getBible();
+    const b = data.books[bi];
+    const unit = bi === 18 ? "편" : "장";
+    bpTitle.textContent = b.name + " · 장 고르기";
+    const curMeta = STAGE_META[curBook] || STAGE_META.gen1;
+    let html = '<div class="bp-note">🎬 장은 말씀극장(그림·목소리)으로, 나머지 장은 읽기로 바로 열려요.</div><div class="bp-grid-chaps">';
+    for (let ci = 0; ci < b.chapters.length; ci++) {
+      const sk = stageKeyFor(bi, ci);
+      const isCur = (curMeta.bi === bi && curMeta.ci === ci);
+      html += '<button class="bp-chap' + (sk ? ' has-stage' : '') + (isCur ? ' current' : '') + '" type="button" data-ci="' + ci + '">' + (sk ? '🎬 ' : '') + (ci + 1) + unit + '</button>';
+    }
+    html += '</div>';
+    bpBody.innerHTML = html;
+    bpBody.querySelectorAll(".bp-chap").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const ci = parseInt(btn.dataset.ci, 10);
+        closeBp();
+        if (window.__hlOpenRef) window.__hlOpenRef(bi, ci, 1);
+      });
+    });
+  }
+  function openBp(mode) {
+    const curMeta = STAGE_META[curBook] || STAGE_META.gen1;
+    if (mode === "chapters") renderBpChaps(curMeta.bi);
+    else renderBpBooks();
+    bpBackdrop.classList.add("open");
+    bpBackdrop.setAttribute("aria-hidden", "false");
+  }
+  function closeBp() {
+    bpBackdrop.classList.remove("open");
+    bpBackdrop.setAttribute("aria-hidden", "true");
+  }
+  document.getElementById("pickBookBtn").addEventListener("click", () => openBp("books"));
+  document.getElementById("pickChapBtn").addEventListener("click", () => openBp("chapters"));
+  bpCloseBtn.addEventListener("click", closeBp);
+  bpBackBtn.addEventListener("click", renderBpBooks);
+  bpBackdrop.addEventListener("click", (e) => { if (e.target === bpBackdrop) closeBp(); });
+  bpTabs.querySelectorAll(".bp-tab").forEach(tab => {
+    tab.addEventListener("click", () => {
+      bpTabs.querySelectorAll(".bp-tab").forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+      bpTab = tab.dataset.tab;
+      renderBpBooks();
+    });
+  });
+  updateNavPills(curBook);
+})();
+</script>
+
 </body>
 </html>

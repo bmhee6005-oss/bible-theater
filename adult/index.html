@@ -19,7 +19,8 @@
     --muted: #b7aa92;
     --font-serif: "Hahmlet", "Noto Serif KR", Georgia, serif;
     --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
-    --verse-size: 26px;
+    --verse-size: 32px;
+    --ui-scale: 1;
   }
   html[data-theme="ivory"] {
     --bg: #f6efe2;
@@ -86,9 +87,9 @@
     background: linear-gradient(
       to bottom,
       rgba(11, 9, 6, 0.78) 0%,
-      rgba(11, 9, 6, 0.12) 28%,
-      rgba(11, 9, 6, 0.25) 52%,
-      rgba(11, 9, 6, 0.88) 78%,
+      rgba(11, 9, 6, 0.14) 26%,
+      rgba(11, 9, 6, 0.44) 52%,
+      rgba(11, 9, 6, 0.9) 76%,
       rgba(11, 9, 6, 0.97) 100%
     );
   }
@@ -96,9 +97,9 @@
     background: linear-gradient(
       to bottom,
       rgba(246, 239, 226, 0.86) 0%,
-      rgba(246, 239, 226, 0.08) 28%,
-      rgba(246, 239, 226, 0.28) 54%,
-      rgba(246, 239, 226, 0.92) 78%,
+      rgba(246, 239, 226, 0.12) 26%,
+      rgba(246, 239, 226, 0.62) 54%,
+      rgba(246, 239, 226, 0.94) 78%,
       rgba(246, 239, 226, 0.98) 100%
     );
   }
@@ -166,8 +167,8 @@
     background: rgba(0,0,0,0.38);
     border: 1px solid var(--gold-soft);
     backdrop-filter: blur(8px);
-    font-size: 16px;
-    font-weight: 600;
+    font-size: calc(16px * var(--ui-scale));
+    font-weight: 700;
     color: var(--gold);
   }
   html[data-theme="ivory"] .brand-pill { background: rgba(255,255,255,0.72); }
@@ -182,9 +183,10 @@
     background: rgba(0,0,0,0.38);
     color: var(--text);
     border-radius: 999px;
-    padding: 8px 13px;
-    font-size: 15px;
-    font-weight: 600;
+    padding: 8px 11px;
+    font-size: calc(15.5px * var(--ui-scale));
+    font-weight: 700;
+    white-space: nowrap;
     cursor: pointer;
     backdrop-filter: blur(8px);
   }
@@ -215,10 +217,10 @@
     background: transparent;
     color: var(--muted);
     border-radius: 9px;
-    padding: 10px 4px;
+    padding: 9px 3px 8px;
     font-family: var(--font-sans);
-    font-size: 16px;
-    font-weight: 600;
+    font-size: calc(17.5px * var(--ui-scale));
+    font-weight: 700;
     letter-spacing: -0.01em;
     cursor: pointer;
     white-space: nowrap;
@@ -226,10 +228,10 @@
   }
   .book-btn .book-sub {
     display: block;
-    font-size: 12px;
-    font-weight: 500;
-    opacity: 0.7;
-    letter-spacing: 0.02em;
+    font-size: calc(13.5px * var(--ui-scale));
+    font-weight: 600;
+    opacity: 0.82;
+    letter-spacing: 0.01em;
     margin-top: 1px;
   }
   .book-btn.active {
@@ -264,24 +266,25 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    font-size: 15.5px;
+    font-size: calc(17.5px * var(--ui-scale));
     color: var(--gold);
-    letter-spacing: 0.04em;
-    font-weight: 600;
+    letter-spacing: 0.02em;
+    font-weight: 700;
     text-shadow: 0 1px 7px rgba(0, 0, 0, 0.75);
   }
   html[data-theme="ivory"] .verse-meta { text-shadow: 0 1px 7px rgba(255, 250, 238, 0.85); }
   .verse-badge {
-    padding: 4px 11px;
+    padding: 5px 12px;
     border-radius: 999px;
     background: var(--gold-soft);
     border: 1px solid var(--gold-soft);
-    font-size: 14.5px;
+    font-size: calc(16.5px * var(--ui-scale));
+    font-weight: 700;
   }
 
   .subtitle-box {
-    min-height: 136px;
-    max-height: 46vh;
+    min-height: 104px;
+    max-height: 54vh;
     display: flex;
     flex-direction: column;
     overflow-y: auto;
@@ -292,16 +295,18 @@
   .verse-text {
     font-family: var(--font-serif);
     font-size: var(--verse-size);
-    line-height: 1.72;
-    font-weight: 500;
+    line-height: 1.62;
+    font-weight: 600;
     color: var(--text);
-    text-shadow: 0 2px 14px rgba(0,0,0,0.65);
+    text-shadow: 0 2px 10px rgba(0,0,0,0.9), 0 0 26px rgba(0,0,0,0.6);
     margin: auto 0;
     word-break: keep-all;
     animation: fadeUp 0.45s ease;
   }
-  html[data-theme="ivory"] .verse-text { text-shadow: none; }
-  .verse-text.long { line-height: 1.6; }
+  html[data-theme="ivory"] .verse-text { text-shadow: 0 1px 10px rgba(255, 250, 238, 0.95), 0 0 24px rgba(255, 250, 238, 0.8); }
+  .verse-text.long { line-height: 1.56; }
+  /* 상자보다 길어 스크롤될 때는 첫 줄부터 보이게 한다 */
+  .subtitle-box.scrolls .verse-text { margin: 0; }
   @keyframes fadeUp {
     from { opacity: 0; transform: translateY(8px); }
     to { opacity: 1; transform: translateY(0); }
@@ -322,9 +327,9 @@
     background: rgba(255,255,255,0.06);
     color: var(--text);
     border-radius: 12px;
-    padding: 12px 16px;
-    font-size: 16.5px;
-    font-weight: 600;
+    padding: 13px 18px;
+    font-size: calc(18px * var(--ui-scale));
+    font-weight: 700;
     cursor: pointer;
   }
   html[data-theme="ivory"] .ctrl-btn { background: rgba(36,27,16,0.06); }
@@ -336,8 +341,8 @@
     background: var(--gold);
     color: #161108;
     border-radius: 12px;
-    padding: 13px 16px;
-    font-size: 16.5px;
+    padding: 14px 16px;
+    font-size: calc(19.5px * var(--ui-scale));
     font-weight: 700;
     cursor: pointer;
     display: flex;
@@ -364,15 +369,16 @@
   @media (max-width: 480px) {
     .settings-strip { flex-wrap: wrap; row-gap: 8px; }
     .chip-group { flex: 1 1 100%; gap: 6px; }
-    .chip { flex: 1; padding: 8px 6px; }
+    .chip { flex: 1; padding: 8px 5px; }
   }
   .chip {
     border: 1px solid var(--gold-soft);
     background: transparent;
     color: var(--muted);
     border-radius: 8px;
-    padding: 6px 10px;
-    font-size: 14.5px;
+    padding: 8px 10px;
+    font-size: calc(15.5px * var(--ui-scale));
+    font-weight: 600;
     cursor: pointer;
   }
   .chip.active {
@@ -383,20 +389,28 @@
   }
 
   .copyright-note {
-    font-size: 13px;
+    font-size: calc(13px * var(--ui-scale));
+    line-height: 1.45;
     color: var(--muted);
     text-align: center;
-    opacity: 0.85;
+    opacity: 0.9;
   }
 
   /* ─────────── 말씀 찾기 (성경 66권) ─────────── */
   .top-actions { flex-wrap: wrap; justify-content: flex-end; }
-  @media (max-width: 400px) {
-    .icon-btn { font-size: 14.5px; padding: 7px 10px; }
-    .brand-pill { font-size: 15px; padding: 7px 11px; }
+  @media (max-width: 480px) {
+    .icon-btn { font-size: calc(15px * var(--ui-scale)); padding: 7px 7px; }
+    .brand-pill { font-size: calc(15.5px * var(--ui-scale)); padding: 7px 9px; }
     .lbl-auto { display: none; }
-    .top-actions { gap: 4px; }
+    .top-actions { gap: 3px; }
     .header-row { gap: 6px; }
+  }
+  /* 아주 좁은 폰(360px대)에서는 알약을 두 줄로 나눠 글자가 깨지지 않게 한다 */
+  @media (max-width: 380px) {
+    .header-row { flex-wrap: wrap; row-gap: 7px; }
+    .top-actions { flex: 1 1 100%; display: grid; grid-template-columns: repeat(3, 1fr); gap: 5px; }
+    .icon-btn { padding: 8px 4px; }
+    .brand-pill { padding: 7px 11px; }
   }
   .icon-btn.find-btn {
     color: var(--gold);
@@ -450,19 +464,19 @@
   }
   .finder-title {
     font-family: var(--font-serif);
-    font-size: 20px;
-    font-weight: 600;
+    font-size: calc(21px * var(--ui-scale));
+    font-weight: 700;
     letter-spacing: 0.01em;
     color: var(--gold);
   }
   .finder-close {
-    width: 34px; height: 34px;
+    width: 38px; height: 38px;
     flex: none;
     border-radius: 50%;
     border: 1px solid var(--gold-soft);
     background: transparent;
     color: var(--muted);
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1;
     cursor: pointer;
   }
@@ -485,7 +499,7 @@
     flex: 1;
     min-width: 0;
     font-family: var(--font-serif);
-    font-size: 18px;
+    font-size: calc(19px * var(--ui-scale));
     padding: 12px 14px;
     border-radius: 14px;
     background: rgba(255, 255, 255, 0.06);
@@ -495,7 +509,7 @@
     -webkit-appearance: none;
     appearance: none;
   }
-  .finder-input::placeholder { color: var(--muted); opacity: 0.85; font-family: var(--font-sans); font-size: 15px; }
+  .finder-input::placeholder { color: var(--muted); opacity: 0.85; font-family: var(--font-sans); font-size: 15.5px; }
   .finder-input:focus { border-color: var(--gold); box-shadow: 0 0 0 3px var(--gold-soft); }
   html[data-theme="ivory"] .finder-input { background: #fffdf7; }
   .finder-submit {
@@ -507,7 +521,7 @@
     color: #17110a;
     font-family: var(--font-sans);
     font-weight: 700;
-    font-size: 15.5px;
+    font-size: calc(17px * var(--ui-scale));
     cursor: pointer;
   }
   html[data-theme="ivory"] .finder-submit { color: #fffaf0; }
@@ -518,9 +532,9 @@
     background: transparent;
     color: var(--muted);
     border-radius: 999px;
-    padding: 5px 10px;
-    font-size: 14px;
-    font-weight: 600;
+    padding: 6px 11px;
+    font-size: calc(15.5px * var(--ui-scale));
+    font-weight: 700;
     cursor: pointer;
   }
   .finder-chips button:active { background: var(--gold-soft); color: var(--gold); }
@@ -533,7 +547,7 @@
   .finder-pick select {
     min-width: 0;
     font-family: var(--font-sans);
-    font-size: 15px;
+    font-size: calc(16.5px * var(--ui-scale));
     padding: 9px 8px;
     border-radius: 11px;
     background: rgba(255, 255, 255, 0.06);
@@ -550,14 +564,14 @@
     color: var(--gold);
     border-radius: 11px;
     padding: 9px 12px;
-    font-size: 14.5px;
+    font-size: calc(16px * var(--ui-scale));
     font-weight: 700;
     cursor: pointer;
   }
 
   .finder-hint {
-    font-size: 14px;
-    line-height: 1.65;
+    font-size: calc(15.5px * var(--ui-scale));
+    line-height: 1.6;
     color: var(--muted);
     padding: 2px 2px 0;
     word-break: keep-all;
@@ -566,16 +580,16 @@
   .finder-meta {
     margin-top: 2px;
     text-align: center;
-    font-size: 13px;
-    line-height: 1.8;
-    letter-spacing: 0.04em;
+    font-size: calc(14.5px * var(--ui-scale));
+    line-height: 1.75;
+    letter-spacing: 0.02em;
     color: var(--muted);
     opacity: 0.75;
   }
   .finder-popular { margin-top: 8px; }
   .finder-popular[hidden] { display: none !important; }
   .fp-title {
-    font-size: 12.5px;
+    font-size: calc(14px * var(--ui-scale));
     letter-spacing: 0.07em;
     color: var(--muted);
     margin-bottom: 7px;
@@ -591,9 +605,9 @@
     background: rgba(255, 255, 255, 0.04);
     color: var(--text);
     border-radius: 10px;
-    padding: 9px 4px;
+    padding: 10px 4px;
     font-family: var(--font-serif);
-    font-size: 14.5px;
+    font-size: calc(16px * var(--ui-scale));
     cursor: pointer;
   }
   .fp-grid button:active { background: var(--gold-soft); color: var(--gold); }
@@ -604,7 +618,7 @@
     align-items: baseline;
     justify-content: space-between;
     gap: 8px;
-    font-size: 14px;
+    font-size: calc(15.5px * var(--ui-scale));
     color: var(--muted);
     padding: 4px 2px 2px;
   }
@@ -626,7 +640,7 @@
   html[data-theme="ivory"] .hit { background: rgba(140, 98, 32, 0.06); }
   .hit-ref {
     display: block;
-    font-size: 13.5px;
+    font-size: calc(15px * var(--ui-scale));
     font-weight: 700;
     letter-spacing: 0.03em;
     color: var(--gold);
@@ -638,8 +652,8 @@
     -webkit-box-orient: vertical;
     overflow: hidden;
     font-family: var(--font-serif);
-    font-size: 17px;
-    line-height: 1.62;
+    font-size: calc(19.5px * var(--ui-scale));
+    line-height: 1.6;
     word-break: keep-all;
   }
   .hit-text mark, .bvt mark {
@@ -663,9 +677,9 @@
     background: transparent;
     color: var(--muted);
     border-radius: 999px;
-    padding: 6px 11px;
-    font-size: 14px;
-    font-weight: 600;
+    padding: 7px 12px;
+    font-size: calc(15.5px * var(--ui-scale));
+    font-weight: 700;
     cursor: pointer;
   }
   .reader-ref {
@@ -673,8 +687,8 @@
     min-width: 0;
     text-align: center;
     font-family: var(--font-serif);
-    font-size: 19px;
-    font-weight: 600;
+    font-size: calc(20px * var(--ui-scale));
+    font-weight: 700;
     color: var(--gold);
     white-space: nowrap;
     overflow: hidden;
@@ -686,8 +700,8 @@
     background: transparent;
     color: var(--gold);
     border-radius: 999px;
-    padding: 6px 11px;
-    font-size: 14px;
+    padding: 7px 12px;
+    font-size: calc(15.5px * var(--ui-scale));
     font-weight: 700;
     cursor: pointer;
   }
@@ -697,7 +711,7 @@
   .reader-sub {
     flex: none;
     text-align: center;
-    font-size: 13px;
+    font-size: calc(14px * var(--ui-scale));
     color: var(--muted);
     padding: 0 16px 9px;
     border-bottom: 1px solid rgba(255, 255, 255, 0.08);
@@ -723,9 +737,9 @@
   .bv + .bv { margin-top: 2px; }
   .bvn {
     flex: none;
-    width: 26px;
+    width: 30px;
     text-align: right;
-    font-size: 13px;
+    font-size: calc(14.5px * var(--ui-scale));
     font-weight: 700;
     color: var(--muted);
     padding-top: 5px;
@@ -733,14 +747,14 @@
   }
   .bvt {
     font-family: var(--font-serif);
-    font-size: 19px;
-    line-height: 1.75;
+    font-size: calc(20px * var(--ui-scale));
+    line-height: 1.7;
     word-break: keep-all;
   }
   .bv.target { background: var(--gold-soft); border-left-color: var(--gold); }
   .bv.target .bvn { color: var(--gold); }
   .bv.reading { background: rgba(231, 194, 117, 0.2); border-left-color: var(--gold); }
-  .bv.empty .bvt { font-family: var(--font-sans); font-size: 13.5px; font-style: italic; color: var(--muted); }
+  .bv.empty .bvt { font-family: var(--font-sans); font-size: 15px; font-style: italic; color: var(--muted); }
 
   .reader-nav {
     flex: none;
@@ -756,8 +770,8 @@
     background: transparent;
     color: var(--text);
     border-radius: 12px;
-    padding: 10px;
-    font-size: 15px;
+    padding: 11px;
+    font-size: calc(16.5px * var(--ui-scale));
     font-weight: 600;
     cursor: pointer;
   }
@@ -769,8 +783,8 @@
     background: var(--gold-soft);
     color: var(--gold);
     border-radius: 12px;
-    padding: 10px;
-    font-size: 15px;
+    padding: 11px;
+    font-size: calc(16.5px * var(--ui-scale));
     font-weight: 700;
     cursor: pointer;
   }
@@ -827,9 +841,9 @@
 
     <div class="settings-strip">
       <div class="chip-group" aria-label="글자 크기">
-        <button class="chip" data-size="21">보통</button>
-        <button class="chip" data-size="26">크게</button>
-        <button class="chip" data-size="31">아주 크게</button>
+        <button class="chip" data-size="24">보통</button>
+        <button class="chip" data-size="32">크게</button>
+        <button class="chip" data-size="38">아주 크게</button>
       </div>
       <div class="chip-group" aria-label="테마">
         <button class="chip" data-theme-pick="gold">밤·금빛</button>
@@ -1024,10 +1038,16 @@
   let idx = loadVerseIndex(book);
   let verses = BOOKS[book].verses;
 
-  const SIZE_OPTIONS = ["21", "26", "31"];
-  const LEGACY_SIZE = { "20": "21", "24": "26", "29": "31" };
-  let fontSize = localStorage.getItem("ps23_size") || "26";
-  if (SIZE_OPTIONS.indexOf(String(fontSize)) === -1) fontSize = LEGACY_SIZE[String(fontSize)] || "26";
+  const SIZE_OPTIONS = ["24", "32", "38"];
+  const SIZE_SCALE = { "24": "1", "32": "1.04", "38": "1.08" };
+  // 예전 화면에서 저장된 크기(20·21·24·26·29·31)는 새 단계로 옮긴다. 기본은 '크게'(32px).
+  const LEGACY_SIZE = { "20": "24", "21": "24", "24": "32", "26": "32", "29": "38", "31": "38" };
+  let fontSize = localStorage.getItem("ps23_size_v2");
+  if (SIZE_OPTIONS.indexOf(String(fontSize)) === -1) {
+    const oldSize = localStorage.getItem("ps23_size");
+    fontSize = oldSize ? (LEGACY_SIZE[String(oldSize)] || "32") : "32";
+    localStorage.setItem("ps23_size_v2", fontSize);
+  }
   let theme = localStorage.getItem("ps23_theme") || "gold";
   let autoPlay = false;
   let speaking = false;
@@ -1062,6 +1082,7 @@
 
   function applySettings() {
     document.documentElement.style.setProperty("--verse-size", fontSize + "px");
+    document.documentElement.style.setProperty("--ui-scale", SIZE_SCALE[String(fontSize)] || "1");
     if (theme === "gold") document.documentElement.removeAttribute("data-theme");
     else document.documentElement.setAttribute("data-theme", theme);
 
@@ -1075,17 +1096,40 @@
       btn.classList.toggle("active", btn.dataset.book === book);
     });
     if (verses && verses[idx]) {
-      verseText.style.fontSize = verseSizeFor(verses[idx].text) + "px";
+      fitVerseSize();
     }
   }
 
-  function verseSizeFor(text) {
-    const base = parseInt(fontSize, 10) || 26;
-    const len = text.length;
-    if (len <= 50) return base;
-    if (len <= 85) return Math.round(base * 0.96);
-    if (len <= 115) return Math.round(base * 0.92);
-    return Math.round(base * 0.88);
+  // 본문은 고른 단계 그대로(24/32/38px) 보여 주고,
+  // 자막 상자보다 길 때만 1px씩 줄여 잘리지 않게 한다. 하한 26px.
+  function fitVerseSize() {
+    const base = parseInt(fontSize, 10) || 32;
+    const floor = Math.min(base, 26);
+    const box = verseText.parentElement;
+    const stage = box.closest("main") || box.parentElement;
+    let size = base;
+    // 나타나는 애니메이션의 이동분이 스크롤 높이에 잡히지 않게 잠깐 끈다
+    verseText.style.animation = "none";
+    box.classList.remove("scrolls");
+    box.style.maxHeight = "";
+    verseText.style.fontSize = size + "px";
+    const vh = () => window.innerHeight || document.documentElement.clientHeight;
+    const fits = () => stage.getBoundingClientRect().bottom <= vh() + 1 &&
+                        box.scrollHeight <= box.clientHeight + 2;
+    let guard = 0;
+    while (size > floor && !fits() && guard < 40) {
+      size -= 1;
+      verseText.style.fontSize = size + "px";
+      guard += 1;
+    }
+    if (!fits()) {
+      // 하한까지 줄여도 넘치면, 화면에 남는 높이만큼만 보이고 위아래로 넘겨 읽는다
+      const over = stage.getBoundingClientRect().bottom - vh();
+      box.style.maxHeight = Math.max(90, Math.round(box.getBoundingClientRect().height - over)) + "px";
+      box.classList.add("scrolls");
+    }
+    verseText.style.animation = "";
+    return size;
   }
 
   function preloadNext() {
@@ -1139,7 +1183,7 @@
     verseText.style.animation = "";
     verseText.textContent = v.text;
     verseText.classList.toggle("long", v.text.length > 70);
-    verseText.style.fontSize = verseSizeFor(v.text) + "px";
+    fitVerseSize();
 
     prevBtn.disabled = idx === 0;
     nextBtn.disabled = idx === verses.length - 1;
@@ -1267,6 +1311,7 @@
     btn.addEventListener("click", () => {
       fontSize = btn.dataset.size;
       localStorage.setItem("ps23_size", fontSize);
+      localStorage.setItem("ps23_size_v2", fontSize);
       applySettings();
     });
   });
@@ -1278,6 +1323,9 @@
       applySettings();
     });
   });
+
+  // 화면 회전·창 크기 변화에도 본문이 잘리지 않게 다시 맞춘다
+  window.addEventListener("resize", () => { if (verses[idx]) fitVerseSize(); });
 
   /* ═══════════ 말씀 찾기 · 성경 66권 (개역한글판) ═══════════ */
   let KRV_CACHE = null;

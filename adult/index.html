@@ -1839,7 +1839,7 @@
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   function updateNavPills() {
-    const m = STAGE_META[currentBook] || STAGE_META.gen1;
+    const m = STAGE_META[book] || STAGE_META.gen1;
     const pb = document.getElementById("pickBookBtn");
     const pc = document.getElementById("pickChapBtn");
     if (pb) pb.innerHTML = "📖 " + m.bookName + " ▾";
@@ -1888,7 +1888,7 @@
     const b = data.books[bi];
     const unit = bi === 18 ? "편" : "장";
     bpTitle.textContent = b.name + " · 장 고르기";
-    const curMeta = STAGE_META[currentBook] || STAGE_META.gen1;
+    const curMeta = STAGE_META[book] || STAGE_META.gen1;
     let html = '<div class="bp-note">🎬 장은 말씀극장(그림·목소리)으로, 나머지 장은 읽기로 바로 열려요.</div><div class="bp-grid-chaps">';
     for (let ci = 0; ci < b.chapters.length; ci++) {
       const sk = stageKeyFor(bi, ci);
@@ -1906,7 +1906,7 @@
     });
   }
   function openBp(mode) {
-    const curMeta = STAGE_META[currentBook] || STAGE_META.gen1;
+    const curMeta = STAGE_META[book] || STAGE_META.gen1;
     if (mode === "chapters") renderBpChaps(curMeta.bi);
     else renderBpBooks();
     bpBackdrop.classList.add("open");

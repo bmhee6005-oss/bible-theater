@@ -12,15 +12,15 @@
 <style>
   :root {
     --cream: #fff6e6;
-    --chrome: rgba(255, 247, 233, 0.92);
+    --chrome: rgba(255, 253, 248, 0.98);
     --chrome-line: rgba(146, 104, 58, 0.22);
-    --ink: #4c3524;
-    --ink-soft: #8a6a4c;
+    --ink: #160c04;
+    --ink-soft: #2e1b0d;
     --accent: #ef9b4e;
     --accent-deep: #c96f27;
     --star: #ffd27d;
-    --sub: #fff8ec;
-    --sub-dim: #e8dcc6;
+    --sub: #ffffff;
+    --sub-dim: #ffffff;
     --font-display: "Jua", "Pretendard", -apple-system, sans-serif;
     --font-read: "Pretendard", -apple-system, BlinkMacSystemFont, sans-serif;
     --verse-size: 34px;
@@ -29,13 +29,13 @@
     --play-a: #ffc47d;
     --play-b: #f0a052;
     --play-c: #e08a34;
-    --on-accent: #4a2d08;
+    --on-accent: #110700;
   }
   html[data-theme="moon"] {
     --chrome: rgba(32, 30, 54, 0.86);
     --chrome-line: rgba(255, 224, 168, 0.26);
-    --ink: #fdf3df;
-    --ink-soft: #c3b8d6;
+    --ink: #ffffff;
+    --ink-soft: #f0e8ff;
     --accent: #f6cf85;
     --accent-deep: #ffb95e;
     --star: #ffe6ab;
@@ -43,13 +43,13 @@
     --play-a: #ffe3ab;
     --play-b: #f6cf85;
     --play-c: #dcae5e;
-    --on-accent: #3b2405;
+    --on-accent: #110700;
   }
   html[data-theme="leaf"] {
-    --chrome: rgba(240, 250, 234, 0.92);
+    --chrome: rgba(246, 253, 242, 0.98);
     --chrome-line: rgba(66, 122, 78, 0.24);
-    --ink: #2f4a37;
-    --ink-soft: #6d8b74;
+    --ink: #0c2112;
+    --ink-soft: #1b3d24;
     --accent: #6fae74;
     --accent-deep: #3f7d4c;
     --star: #bde3a2;
@@ -57,7 +57,7 @@
     --play-a: #a9d79a;
     --play-b: #86c078;
     --play-c: #58994f;
-    --on-accent: #17360f;
+    --on-accent: #071702;
   }
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
@@ -209,7 +209,7 @@
     font-family: var(--font-read);
     font-size: calc(13.5px * var(--ui-scale));
     font-weight: 700;
-    opacity: 0.85;
+    opacity: 1;
     letter-spacing: 0.01em;
   }
   .book-btn.active {
@@ -217,7 +217,7 @@
     color: var(--on-accent);
     box-shadow: 0 3px 10px rgba(120, 80, 30, 0.26);
   }
-  .book-btn.active .book-sub { opacity: 0.85; }
+  .book-btn.active .book-sub { opacity: 1; }
 
   /* ── 가운데 탭 영역 ── */
   .tap-zones { position: relative; z-index: 1; flex: 1; display: flex; }
@@ -367,7 +367,7 @@
     font-size: calc(12px * var(--ui-scale));
     line-height: 1.4;
     text-align: center;
-    color: rgba(255, 245, 228, 0.62);
+    color: rgba(255, 255, 255, 0.92);
     letter-spacing: -0.02em;
   }
 

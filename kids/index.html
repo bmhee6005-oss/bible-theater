@@ -85,18 +85,117 @@
   /* ── 그림 ── */
   .scene { position: absolute; inset: 0; z-index: 0; overflow: hidden; }
   .scene-img {
+    position: absolute; inset: 0;
     width: 100%; height: 100%;
     object-fit: cover;
-    opacity: 1;
-    transition: opacity 0.7s ease;
-    animation: drift 22s ease-in-out infinite alternate;
+    opacity: 0;
+    transition: opacity 1.05s ease;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
   }
-  @keyframes drift {
-    0% { transform: scale(1.0) translateY(0); }
-    100% { transform: scale(1.06) translateY(-1.2%); }
+  .scene-img.shown { opacity: 1; }
+
+  /* ── 동화책이 살아 움직이는 카메라 무브 — 절마다 다른 움직임 ── */
+  .scene-img.kb-zoom-in   { animation: kbZoomIn 23s ease-in-out infinite alternate; }
+  .scene-img.kb-zoom-out  { animation: kbZoomOut 23s ease-in-out infinite alternate; }
+  .scene-img.kb-pan-lr    { animation: kbPanLR 26s ease-in-out infinite alternate; }
+  .scene-img.kb-pan-rl    { animation: kbPanRL 26s ease-in-out infinite alternate; }
+  .scene-img.kb-diag-up   { animation: kbDiagUp 25s ease-in-out infinite alternate; }
+  .scene-img.kb-diag-down { animation: kbDiagDown 25s ease-in-out infinite alternate; }
+
+  @keyframes kbZoomIn {
+    0%   { transform: scale(1.05) translate3d(0, 0.5%, 0); }
+    100% { transform: scale(1.14) translate3d(0, -0.9%, 0); }
+  }
+  @keyframes kbZoomOut {
+    0%   { transform: scale(1.14) translate3d(0, -0.9%, 0); }
+    100% { transform: scale(1.05) translate3d(0, 0.5%, 0); }
+  }
+  @keyframes kbPanLR {
+    0%   { transform: scale(1.13) translate3d(-2.8%, 0.3%, 0); }
+    100% { transform: scale(1.13) translate3d(2.8%, -0.3%, 0); }
+  }
+  @keyframes kbPanRL {
+    0%   { transform: scale(1.13) translate3d(2.8%, -0.3%, 0); }
+    100% { transform: scale(1.13) translate3d(-2.8%, 0.3%, 0); }
+  }
+  @keyframes kbDiagUp {
+    0%   { transform: scale(1.12) translate3d(-2.2%, 2%, 0); }
+    100% { transform: scale(1.12) translate3d(2.2%, -2%, 0); }
+  }
+  @keyframes kbDiagDown {
+    0%   { transform: scale(1.12) translate3d(2.2%, -2%, 0); }
+    100% { transform: scale(1.12) translate3d(-2.2%, 2%, 0); }
+  }
+
+  /* ── 햇살 일렁임 · 반짝이는 빛 ── */
+  .scene-light {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  .sun-glow {
+    position: absolute;
+    left: 64%;
+    top: 8%;
+    width: 155%;
+    aspect-ratio: 1 / 1;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(circle at 50% 50%,
+      rgba(255, 252, 228, 0.48) 0%,
+      rgba(255, 240, 188, 0.24) 20%,
+      rgba(255, 226, 158, 0.11) 40%,
+      rgba(255, 220, 150, 0) 68%);
+    animation: sunBreath 17s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+  }
+  @keyframes sunBreath {
+    0%   { opacity: 0.6; transform: translate(-50%, -50%) scale(0.94); }
+    100% { opacity: 1; transform: translate(-50%, -50%) scale(1.06); }
+  }
+  .sun-shimmer {
+    position: absolute;
+    inset: -22%;
+    background: repeating-linear-gradient(106deg,
+      rgba(255, 255, 255, 0) 0px,
+      rgba(255, 255, 255, 0.1) 26px,
+      rgba(255, 255, 255, 0) 52px,
+      rgba(255, 252, 232, 0.06) 82px,
+      rgba(255, 255, 255, 0) 118px);
+    animation: shimmerDrift 26s ease-in-out infinite alternate;
+    will-change: transform, opacity;
+  }
+  @keyframes shimmerDrift {
+    0%   { opacity: 0.34; transform: translate3d(-3%, 0, 0); }
+    100% { opacity: 0.72; transform: translate3d(3%, 1.2%, 0); }
+  }
+
+  /* ── 별빛 · 꽃가루 입자 (canvas) ── */
+  .scene-particles {
+    position: absolute;
+    inset: 0;
+    z-index: 3;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .scene-img,
+    .scene-img.kb-zoom-in,
+    .scene-img.kb-zoom-out,
+    .scene-img.kb-pan-lr,
+    .scene-img.kb-pan-rl,
+    .scene-img.kb-diag-up,
+    .scene-img.kb-diag-down { animation: none !important; transform: scale(1.08); }
+    .sun-glow,
+    .sun-shimmer { animation: none !important; }
+    .scene-particles { display: none !important; }
   }
   .scene-veil {
-    position: absolute; inset: 0;
+    position: absolute; inset: 0; z-index: 1;
     background: linear-gradient(
       to bottom,
       rgba(22, 18, 38, 0.34) 0%,
@@ -850,7 +949,13 @@
 <div class="app-shell">
   <div class="scene">
     <img id="sceneImg" class="scene-img" src="images/gen1_v1.jpg" alt="성경 이야기 그림" />
+    <img id="sceneImgAlt" class="scene-img" alt="" aria-hidden="true" />
     <div class="scene-veil"></div>
+    <div class="scene-light" aria-hidden="true">
+      <div class="sun-glow"></div>
+      <div class="sun-shimmer"></div>
+    </div>
+    <canvas id="sceneParticles" class="scene-particles" aria-hidden="true"></canvas>
   </div>
 
   <header class="top-bar">
@@ -1769,6 +1874,36 @@
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
 
   const sceneImg = document.getElementById("sceneImg");
+  const sceneImgAlt = document.getElementById("sceneImgAlt");
+
+  /* ── 동화책 장면 전환 : 두 장을 겹쳐 두고 카메라 무브를 바꿔 가며 넘긴다 ── */
+  const CAMERA_MOVES = ["kb-zoom-in", "kb-pan-lr", "kb-zoom-out", "kb-diag-up", "kb-pan-rl", "kb-diag-down"];
+  let sceneFront = sceneImg;
+  let sceneFirstPaint = true;
+
+  function showScene(src, moveIdx) {
+    const first = sceneFirstPaint;
+    sceneFirstPaint = false;
+    const next = first ? sceneImg : (sceneFront === sceneImg ? sceneImgAlt : sceneImg);
+    const prev = sceneFront;
+    next.classList.remove("shown");
+    for (let i = 0; i < CAMERA_MOVES.length; i += 1) next.classList.remove(CAMERA_MOVES[i]);
+    void next.offsetWidth;
+    const move = CAMERA_MOVES[((moveIdx % CAMERA_MOVES.length) + CAMERA_MOVES.length) % CAMERA_MOVES.length];
+    next.classList.add(move);
+    if (next.getAttribute("src") !== src) next.src = src;
+    next.style.zIndex = "2";
+    if (prev !== next) prev.style.zIndex = "1";
+    sceneFront = next;
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () { next.classList.add("shown"); });
+    });
+    if (prev !== next) {
+      setTimeout(function () {
+        if (sceneFront !== prev) prev.classList.remove("shown");
+      }, 1200);
+    }
+  }
   const progressBars = document.getElementById("progressBars");
   const verseRef = document.getElementById("verseRef");
   const verseCount = document.getElementById("verseCount");
@@ -1926,7 +2061,7 @@
   }
 
   function applyVerseContent(v) {
-    sceneImg.src = v.img;
+    showScene(v.img, idx);
     verseRef.textContent = "🐣 " + v.ref;
     verseCount.textContent = (idx + 1) + " / " + verses.length;
 
@@ -1947,17 +2082,15 @@
   function render(smooth) {
     const v = verses[idx];
     if (!smooth) {
-      sceneImg.style.opacity = "1";
+      verseText.style.opacity = "1";
       applyVerseContent(v);
       return;
     }
-    sceneImg.style.opacity = "0.25";
     verseText.style.transition = "opacity 0.45s ease";
     verseText.style.opacity = "0";
     setTimeout(function () {
       applyVerseContent(v);
       requestAnimationFrame(function () {
-        sceneImg.style.opacity = "1";
         verseText.style.opacity = "1";
       });
     }, 400);
@@ -2725,6 +2858,128 @@
     });
   });
   updateNavPills(curBook);
+})();
+</script>
+
+
+<script>
+/* ✨ 반짝이며 떠다니는 별빛 · 꽃가루 — 터치와 자막은 건드리지 않는다 */
+(function () {
+  const canvas = document.getElementById("sceneParticles");
+  if (!canvas || !canvas.getContext) return;
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    canvas.style.display = "none";
+    return;
+  }
+  const ctx = canvas.getContext("2d");
+  const DPR = Math.min(2, window.devicePixelRatio || 1);
+  const COLORS = [
+    [255, 250, 214],
+    [255, 218, 156],
+    [255, 196, 208],
+    [186, 234, 206],
+    [200, 226, 255]
+  ];
+  let W = 0, H = 0, parts = [], sprites = [], raf = 0, last = 0;
+
+  /* 네 갈래로 반짝이는 별 모양 + 둥근 빛 */
+  function makeSprite(rgb) {
+    const s = document.createElement("canvas");
+    s.width = 72; s.height = 72;
+    const c = s.getContext("2d");
+    const col = rgb[0] + "," + rgb[1] + "," + rgb[2];
+    const g = c.createRadialGradient(36, 36, 0, 36, 36, 36);
+    g.addColorStop(0, "rgba(" + col + ",0.85)");
+    g.addColorStop(0.22, "rgba(" + col + ",0.3)");
+    g.addColorStop(0.55, "rgba(" + col + ",0.07)");
+    g.addColorStop(1, "rgba(" + col + ",0)");
+    c.fillStyle = g;
+    c.beginPath(); c.arc(36, 36, 36, 0, Math.PI * 2); c.fill();
+    c.save();
+    c.translate(36, 36);
+    c.fillStyle = "rgba(" + col + ",0.75)";
+    for (let k = 0; k < 2; k += 1) {
+      c.beginPath();
+      c.moveTo(0, -32);
+      c.quadraticCurveTo(3.2, -3.2, 32, 0);
+      c.quadraticCurveTo(3.2, 3.2, 0, 32);
+      c.quadraticCurveTo(-3.2, 3.2, -32, 0);
+      c.quadraticCurveTo(-3.2, -3.2, 0, -32);
+      c.fill();
+      c.rotate(Math.PI / 2);
+    }
+    c.restore();
+    return s;
+  }
+
+  function spawn(initial) {
+    const down = Math.random() < 0.42;
+    return {
+      si: (Math.random() * COLORS.length) | 0,
+      x: Math.random() * W,
+      y: initial ? Math.random() * H : (down ? -30 - Math.random() * 40 : H + 24 + Math.random() * 40),
+      r: 1.4 + Math.random() * 2.2,
+      vx: (Math.random() - 0.5) * 9,
+      vy: (down ? 5 + Math.random() * 8 : 6 + Math.random() * 13),
+      up: !down,
+      sway: 0.45 + Math.random() * 1.05,
+      phase: Math.random() * Math.PI * 2,
+      alpha: 0.22 + Math.random() * 0.45,
+      tw: 0.7 + Math.random() * 1.8
+    };
+  }
+
+  function build() {
+    const n = Math.round(Math.max(20, Math.min(46, (W * H) / 10500)));
+    parts = [];
+    for (let i = 0; i < n; i += 1) parts.push(spawn(true));
+  }
+
+  function resize() {
+    const box = canvas.parentElement.getBoundingClientRect();
+    W = Math.max(1, Math.round(box.width));
+    H = Math.max(1, Math.round(box.height));
+    canvas.width = Math.round(W * DPR);
+    canvas.height = Math.round(H * DPR);
+    ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
+    if (!sprites.length) sprites = COLORS.map(makeSprite);
+    build();
+  }
+
+  function step(t) {
+    raf = requestAnimationFrame(step);
+    if (!last) last = t;
+    let dt = (t - last) / 1000;
+    last = t;
+    if (dt > 0.06) dt = 0.06;
+    ctx.clearRect(0, 0, W, H);
+    for (let i = 0; i < parts.length; i += 1) {
+      const p = parts[i];
+      p.phase += dt * p.sway;
+      if (p.up) p.y -= p.vy * dt;
+      else p.y += p.vy * dt;
+      p.x += (p.vx + Math.sin(p.phase) * 11) * dt;
+      if (p.y < -34 || p.y > H + 34) { parts[i] = spawn(false); continue; }
+      if (p.x < -30) p.x = W + 18;
+      else if (p.x > W + 30) p.x = -18;
+      const a = p.alpha * (0.55 + 0.45 * Math.sin((t / 1000) * p.tw + p.phase));
+      const size = p.r * 8;
+      ctx.globalAlpha = a < 0 ? 0 : (a > 0.9 ? 0.9 : a);
+      ctx.drawImage(sprites[p.si], p.x - size / 2, p.y - size / 2, size, size);
+    }
+    ctx.globalAlpha = 1;
+  }
+
+  function start() { if (!raf) { last = 0; raf = requestAnimationFrame(step); } }
+  function stop() { if (raf) { cancelAnimationFrame(raf); raf = 0; } }
+
+  window.addEventListener("resize", resize);
+  window.addEventListener("orientationchange", function () { setTimeout(resize, 220); });
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) stop(); else start();
+  });
+  resize();
+  start();
 })();
 </script>
 

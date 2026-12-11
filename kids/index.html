@@ -2481,6 +2481,39 @@
         };
       })
     },
+    gen33: {
+      label: "창세기 33장",
+      verses: [
+        { num: 1, text: "야곱이 눈을 들어 보니 에서가 사백인을 거느리고 오는지라 그 자식들을 나누어 레아와 라헬과 두 여종에게 맡기고" },
+        { num: 2, text: "여종과 그 자식들은 앞에 두고 레아와 그 자식들은 다음에 두고 라헬과 요셉은 뒤에 두고" },
+        { num: 3, text: "자기는 그들 앞에서 나아가되 몸을 일곱번 땅에 굽히며 그 형 에서에게 가까이 하니" },
+        { num: 4, text: "에서가 달려와서 그를 맞아서 안고 목을 어긋맞기고 그와 입맞추고 피차 우니라" },
+        { num: 5, text: "에서가 눈을 들어 여인과 자식들을 보고 묻되 너와 함께한 이들은 누구냐 야곱이 가로되 하나님이 주의 종에게 은혜로 주신 자식이니이다" },
+        { num: 6, text: "때에 여종들이 그 자식으로 더불어 나아와 절하고" },
+        { num: 7, text: "레아도 그 자식으로 더불어 나아와 절하고 그 후에 요셉이 라헬로 더불어 나아와 절하니" },
+        { num: 8, text: "에서가 또 가로되 나의 만난바 이 모든 떼는 무슨 까닭이냐 야곱이 가로되 내 주께 은혜를 입으려 함이니이다" },
+        { num: 9, text: "에서가 가로되 내 동생아 내게 있는 것이 족하니 네 소유는 네게 두라" },
+        { num: 10, text: "야곱이 가로되 그렇지 아니하니이다 형님께 은혜를 얻었사오면 청컨대 내 손에서 이 예물을 받으소서 내가 형님의 얼굴을 뵈온즉 하나님의 얼굴을 본 것 같사오며 형님도 나를 기뻐하심이니이다" },
+        { num: 11, text: "하나님이 내게 은혜를 베푸셨고 나의 소유도 족하오니 청컨대 내가 형님께 드리는 예물을 받으소서 하고 그에게 강권하매 받으니라" },
+        { num: 12, text: "에서가 가로되 우리가 떠나가자 내가 너의 앞잡이가 되리라" },
+        { num: 13, text: "야곱이 그에게 이르되 내 주도 아시거니와 자식들은 유약하고 내게 있는 양떼와 소가 새끼를 데렸은즉 하루만 과히 몰면 모든 떼가 죽으리니" },
+        { num: 14, text: "청컨대 내 주는 종보다 앞서 가소서 나는 앞에 가는 짐승과 자식의 행보대로 천천히 인도하여 세일로 가서 내 주께 나아가리이다" },
+        { num: 15, text: "에서가 가로되 내가 내 종자 수인을 네게 머물리라 야곱이 가로되 어찌하여 그리 하리이까 나로 내 주께 은혜를 얻게 하소서 하매" },
+        { num: 16, text: "이 날에 에서는 세일로 회정하고" },
+        { num: 17, text: "야곱은 숙곳에 이르러 자기를 위하여 집을 짓고 짐승을 위하여 우릿간을 지은고로 그 땅 이름을 숙곳이라 부르더라" },
+        { num: 18, text: "야곱이 밧단아람에서부터 평안히 가나안 땅 세겜 성에 이르러 성 앞에 그 장막을 치고" },
+        { num: 19, text: "그 장막 친 밭을 세겜의 아비 하몰의 아들들의 손에서 은 일백개로 사고" },
+        { num: 20, text: "거기 단을 쌓고 그 이름을 엘엘로헤이스라엘이라 하였더라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "창세기 33장 " + v.num + "절",
+          img: "images/gen33_v" + v.num + ".jpg",
+          audio: "audio/gen33_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -2502,7 +2535,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -3073,6 +3106,7 @@
     if (bi === 0 && ci === 29) return "gen30";
     if (bi === 0 && ci === 30) return "gen31";
     if (bi === 0 && ci === 31) return "gen32";
+    if (bi === 0 && ci === 32) return "gen33";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -3421,6 +3455,7 @@
     gen30: { bi: 0, ci: 29, bookName: "창세기", chapLabel: "30장", sub: "43절" },
     gen31: { bi: 0, ci: 30, bookName: "창세기", chapLabel: "31장", sub: "55절" },
     gen32: { bi: 0, ci: 31, bookName: "창세기", chapLabel: "32장", sub: "32절" },
+    gen33: { bi: 0, ci: 32, bookName: "창세기", chapLabel: "33장", sub: "20절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -3477,6 +3512,7 @@
     if (bi === 0 && ci === 29) return "gen30";
     if (bi === 0 && ci === 30) return "gen31";
     if (bi === 0 && ci === 31) return "gen32";
+    if (bi === 0 && ci === 32) return "gen33";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

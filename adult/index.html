@@ -1392,6 +1392,37 @@
         audio: "audio/gen50_v" + v.num + ".mp3"
       }))
     },
+    ex01: {
+      label: "출애굽기 1장",
+      verses: [
+        { num: 1, text: "야곱과 함께 각기 권속을 데리고 애굽에 이른 이스라엘 아들들의 이름은 이러하니" },
+        { num: 2, text: "르우벤과 시므온과 레위와 유다와" },
+        { num: 3, text: "잇사갈과 스불론과 베냐민과" },
+        { num: 4, text: "단과 납달리와 갓과 아셀이요" },
+        { num: 5, text: "이미 애굽에 있는 요셉까지 야곱의 혈속이 모두 칠십인이었더라" },
+        { num: 6, text: "요셉과 그의 모든 형제와 그 시대 사람은 다 죽었고" },
+        { num: 7, text: "이스라엘 자손은 생육이 중다하고 번식하고 창성하고 심히 강대하여 온 땅에 가득하게 되었더라" },
+        { num: 8, text: "요셉을 알지 못하는 새 왕이 일어나서 애굽을 다스리더니" },
+        { num: 9, text: "그가 그 신민에게 이르되 이 백성 이스라엘 자손이 우리보다 많고 강하도다" },
+        { num: 10, text: "자, 우리가 그들에게 대하여 지혜롭게 하자 두렵건대 그들이 더 많게 되면 전쟁이 일어날 때에 우리 대적과 합하여 우리와 싸우고 이 땅에서 갈까 하노라 하고" },
+        { num: 11, text: "감독들을 그들 위에 세우고 그들에게 무거운 짐을 지워 괴롭게 하여 그들로 바로를 위하여 국고성 비돔과 라암셋을 건축하게 하니라" },
+        { num: 12, text: "그러나 학대를 받을수록 더욱 번식하고 창성하니 애굽 사람이 이스라엘 자손을 인하여 근심하여" },
+        { num: 13, text: "이스라엘 자손의 역사를 엄하게 하여" },
+        { num: 14, text: "고역으로 그들의 생활을 괴롭게 하니 곧 흙 이기기와 벽돌 굽기와 농사의 여러가지 일이라 그 시키는 역사가 다 엄하였더라" },
+        { num: 15, text: "애굽 왕이 히브리 산파 십브라라 하는 자와 부아라 하는 자에게 일러" },
+        { num: 16, text: "가로되 너희는 히브리 여인을 위하여 조산할 때에 살펴서 남자여든 죽이고 여자여든 그는 살게 두라" },
+        { num: 17, text: "그러나 산파들이 하나님을 두려워하여 애굽 왕의 명을 어기고 남자를 살린지라" },
+        { num: 18, text: "애굽 왕이 산파를 불러서 그들에게 이르되 너희가 어찌 이같이 하여 남자를 살렸느냐" },
+        { num: 19, text: "산파가 바로에게 대답하되 히브리 여인은 애굽 여인과 같지 아니하고 건장하여 산파가 그들에게 이르기 전에 해산하였더이다 하매" },
+        { num: 20, text: "하나님이 그 산파들에게 은혜를 베푸시니라 백성은 생육이 번성하고 심히 강대하며" },
+        { num: 21, text: "산파는 하나님을 경외하였으므로 하나님이 그들의 집을 왕성케 하신지라" },
+        { num: 22, text: "그러므로 바로가 그 모든 신민에게 명하여 가로되 남자가 나거든 너희는 그를 하수에 던지고 여자여든 살리라 하였더라" }
+      ].map(v => Object.assign(v, {
+        ref: "출애굽기 1장 " + v.num + "절",
+        img: "images/ex01_v" + v.num + ".jpg",
+        audio: "audio/ex01_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -3123,7 +3154,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -3698,6 +3729,7 @@
     if (bi === 0 && ci === 47) return "gen48";
     if (bi === 0 && ci === 48) return "gen49";
     if (bi === 0 && ci === 49) return "gen50";
+    if (bi === 1 && ci === 0) return "ex01";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -4060,6 +4092,7 @@
     gen48: { bi: 0, ci: 47, bookName: "창세기", chapLabel: "48장", sub: "22절" },
     gen49: { bi: 0, ci: 48, bookName: "창세기", chapLabel: "49장", sub: "33절" },
     gen50: { bi: 0, ci: 49, bookName: "창세기", chapLabel: "50장", sub: "26절" },
+    ex01: { bi: 1, ci: 0, bookName: "출애굽기", chapLabel: "1장", sub: "22절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -4134,6 +4167,7 @@
     if (bi === 0 && ci === 47) return "gen48";
     if (bi === 0 && ci === 48) return "gen49";
     if (bi === 0 && ci === 49) return "gen50";
+    if (bi === 1 && ci === 0) return "ex01";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

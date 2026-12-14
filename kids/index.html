@@ -1103,6 +1103,8 @@
 
 <script>
 (function () {
+  // 출애굽기 1~5장 그림·낭독은 저장소 용량 분리를 위해 bible-theater-exodus 에서 불러온다
+  const EXODUS_MEDIA = "https://bmhee6005-oss.github.io/bible-theater-exodus/kids/";
   const BOOKS = {
     gen1: {
       label: "창세기 1장",
@@ -3317,8 +3319,8 @@
           num: v.num,
           text: v.text,
           ref: "출애굽기 1장 " + v.num + "절",
-          img: "images/ex01_v" + v.num + ".jpg",
-          audio: "audio/ex01_v" + v.num + ".mp3"
+          img: EXODUS_MEDIA + "images/ex01_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex01_v" + v.num + ".mp3"
         };
       })
     },
@@ -3355,8 +3357,8 @@
           num: v.num,
           text: v.text,
           ref: "출애굽기 2장 " + v.num + "절",
-          img: "images/ex02_v" + v.num + ".jpg",
-          audio: "audio/ex02_v" + v.num + ".mp3"
+          img: EXODUS_MEDIA + "images/ex02_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex02_v" + v.num + ".mp3"
         };
       })
     },
@@ -3390,8 +3392,8 @@
           num: v.num,
           text: v.text,
           ref: "출애굽기 3장 " + v.num + "절",
-          img: "images/ex03_v" + v.num + ".jpg",
-          audio: "audio/ex03_v" + v.num + ".mp3"
+          img: EXODUS_MEDIA + "images/ex03_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex03_v" + v.num + ".mp3"
         };
       })
     },
@@ -3434,8 +3436,8 @@
           num: v.num,
           text: v.text,
           ref: "출애굽기 4장 " + v.num + "절",
-          img: "images/ex04_v" + v.num + ".jpg",
-          audio: "audio/ex04_v" + v.num + ".mp3"
+          img: EXODUS_MEDIA + "images/ex04_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex04_v" + v.num + ".mp3"
         };
       })
     },
@@ -3470,8 +3472,8 @@
           num: v.num,
           text: v.text,
           ref: "출애굽기 5장 " + v.num + "절",
-          img: "images/ex05_v" + v.num + ".jpg",
-          audio: "audio/ex05_v" + v.num + ".mp3"
+          img: EXODUS_MEDIA + "images/ex05_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex05_v" + v.num + ".mp3"
         };
       })
     },

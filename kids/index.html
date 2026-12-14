@@ -3693,6 +3693,29 @@
         };
       })
     },
+    ex11: {
+      label: "출애굽기 11장",
+      verses: [
+        { num: 1, text: "여호와께서 모세에게 이르시기를 내가 이제 한가지 재앙을 바로와 애굽에 내린 후에야 그가 너희를 여기서 보낼찌라 그가 너희를 보낼 때에는 여기서 정녕 다 쫓아 내리니" },
+        { num: 2, text: "백성에게 말하여 남녀로 각기 이웃들에게 은, 금패물을 구하게 하라 하시더니" },
+        { num: 3, text: "여호와께서 그 백성으로 애굽 사람의 은혜를 받게 하셨고 또 그 사람 모세는 애굽국에서 바로의 신하와 백성에게 심히 크게 뵈었더라" },
+        { num: 4, text: "모세가 바로에게 이르되 여호와께서 이같이 말씀하시기를 밤중에 내가 애굽 가운데로 들어가리니" },
+        { num: 5, text: "애굽 가운데 처음 난 것은 위에 앉은 바로의 장자로부터 맷돌 뒤에 있는 여종의 장자까지와 모든 생축의 처음 난 것이 죽을찌라" },
+        { num: 6, text: "애굽 전국에 전무후무한 큰 곡성이 있으리라" },
+        { num: 7, text: "그러나 이스라엘 자손에게는 사람에게나 짐승에게나 개도 그 혀를 움직이지 않으리니 여호와가 애굽 사람과 이스라엘 사이에 구별하는 줄을 너희가 알리라 하셨나니" },
+        { num: 8, text: "왕의 이 모든 신하가 내게 내려와서 내게 절하며 이르기를 너와 너를 좇는 온 백성은 나가라 한 후에야 내가 나가리라 하고 심히 노하여 바로에게서 나오니라" },
+        { num: 9, text: "여호와께서 모세에게 이르시기를 바로가 너희를 듣지 아니할찌라 그러므로 내가 애굽 땅에서 나의 기사를 더하리라 하셨고" },
+        { num: 10, text: "모세와 아론이 이 모든 기사를 바로 앞에서 행하였으나 여호와께서 바로의 마음을 강퍅케 하셨으므로 그가 이스라엘 자손을 그 나라에서 보내지 아니하였더라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "출애굽기 11장 " + v.num + "절",
+          img: EXODUS_MEDIA + "images/ex11_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex11_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -3714,7 +3737,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -4313,6 +4336,7 @@
     if (bi === 1 && ci === 7) return "ex08";
     if (bi === 1 && ci === 8) return "ex09";
     if (bi === 1 && ci === 9) return "ex10";
+    if (bi === 1 && ci === 10) return "ex11";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -4689,6 +4713,7 @@
     ex08: { bi: 1, ci: 7, bookName: "출애굽기", chapLabel: "8장", sub: "32절" },
     ex09: { bi: 1, ci: 8, bookName: "출애굽기", chapLabel: "9장", sub: "35절" },
     ex10: { bi: 1, ci: 9, bookName: "출애굽기", chapLabel: "10장", sub: "29절" },
+    ex11: { bi: 1, ci: 10, bookName: "출애굽기", chapLabel: "11장", sub: "10절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -4773,6 +4798,7 @@
     if (bi === 1 && ci === 7) return "ex08";
     if (bi === 1 && ci === 8) return "ex09";
     if (bi === 1 && ci === 9) return "ex10";
+    if (bi === 1 && ci === 10) return "ex11";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

@@ -3948,6 +3948,35 @@
         };
       })
     },
+    ex17: {
+      label: "출애굽기 17장",
+      verses: [
+        { num: 1, text: "이스라엘 자손의 온 회중이 여호와의 명령대로 신 광야에서 떠나 그 노정대로 행하여 르비딤에 장막을 쳤으나 백성이 마실 물이 없는지라" },
+        { num: 2, text: "백성이 모세와 다투어 가로되 우리에게 물을 주어 마시게 하라 모세가 그들에게 이르되 너희가 어찌하여 나와 다투느냐 너희가 어찌하여 여호와를 시험하느냐" },
+        { num: 3, text: "거기서 백성이 물에 갈하매 그들이 모세를 대하여 원망하여 가로되 당신이 어찌하여 우리를 애굽에서 인도하여 내어서 우리와 우리 자녀와 우리 생축으로 목말라 죽게 하느냐" },
+        { num: 4, text: "모세가 여호와께 부르짖어 가로되 내가 이 백성에게 어떻게 하리이까 그들이 얼마 아니면 내게 돌질 하겠나이다" },
+        { num: 5, text: "여호와께서 모세에게 이르시되 백성 앞을 지나가서 이스라엘 장로들을 데리고 하수를 치던 네 지팡이를 손에 잡고 가라" },
+        { num: 6, text: "내가 거기서 호렙산 반석 위에 너를 대하여 서리니 너는 반석을 치라 그것에서 물이 나리니 백성이 마시리라 모세가 이스라엘 장로들의 목전에서 그대로 행하니라" },
+        { num: 7, text: "그가 그곳 이름을 맛사라 또는 므리바라 불렀으니 이는 이스라엘 자손이 다투었음이요 또는 그들이 여호와를 시험하여 이르기를 여호와께서 우리 중에 계신가 아닌가 하였음이더라" },
+        { num: 8, text: "때에 아말렉이 이르러 이스라엘과 르비딤에서 싸우니라" },
+        { num: 9, text: "모세가 여호수아에게 이르되 우리를 위하여 사람들을 택하여 나가서 아말렉과 싸우라 내일 내가 하나님의 지팡이를 손에 잡고 산꼭대기에 서리라" },
+        { num: 10, text: "여호수아가 모세의 말대로 행하여 아말렉과 싸우고 모세와 아론과 훌은 산꼭대기에 올라가서" },
+        { num: 11, text: "모세가 손을 들면 이스라엘이 이기고 손을 내리면 아말렉이 이기더니" },
+        { num: 12, text: "모세의 팔이 피곤하매 그들이 돌을 가져다가 모세의 아래에 놓아 그로 그 위에 앉게 하고 아론과 훌이 하나는 이편에서, 하나는 저편에서 모세의 손을 붙들어 올렸더니 그 손이 해가 지도록 내려오지 아니한지라" },
+        { num: 13, text: "여호수아가 칼날로 아말렉과 그 백성을 쳐서 파하니라" },
+        { num: 14, text: "여호와께서 모세에게 이르시되 이것을 책에 기록하여 기념하게 하고 여호수아의 귀에 외워 들리라 내가 아말렉을 도말하여 천하에서 기억함이 없게 하리라" },
+        { num: 15, text: "모세가 단을 쌓고 그 이름을 여호와 닛시라 하고" },
+        { num: 16, text: "가로되 여호와께서 맹세하시기를 여호와가 아말렉으로 더불어 대대로 싸우리라 하셨다 하였더라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "출애굽기 17장 " + v.num + "절",
+          img: EXODUS_MEDIA + "images/ex17_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex17_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -3969,7 +3998,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -4574,6 +4603,7 @@
     if (bi === 1 && ci === 13) return "ex14";
     if (bi === 1 && ci === 14) return "ex15";
     if (bi === 1 && ci === 15) return "ex16";
+    if (bi === 1 && ci === 16) return "ex17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -4956,6 +4986,7 @@
     ex14: { bi: 1, ci: 13, bookName: "출애굽기", chapLabel: "14장", sub: "31절" },
     ex15: { bi: 1, ci: 14, bookName: "출애굽기", chapLabel: "15장", sub: "27절" },
     ex16: { bi: 1, ci: 15, bookName: "출애굽기", chapLabel: "16장", sub: "36절" },
+    ex17: { bi: 1, ci: 16, bookName: "출애굽기", chapLabel: "17장", sub: "16절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -5046,6 +5077,7 @@
     if (bi === 1 && ci === 13) return "ex14";
     if (bi === 1 && ci === 14) return "ex15";
     if (bi === 1 && ci === 15) return "ex16";
+    if (bi === 1 && ci === 16) return "ex17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

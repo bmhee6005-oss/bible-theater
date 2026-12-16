@@ -42,8 +42,9 @@ holyletter-web/
 
 ## 알아두실 점
 
-- 그림·낭독 용량은 이 저장소와 `bible-theater-exodus` 저장소를 합쳐 약 880MB입니다.
-  GitHub Pages는 저장소마다 1GB까지, 파일 하나는 100MB까지 괜찮습니다.
+- 그림·낭독 용량은 이 저장소(창세기 1~50장 + 시편 23편)가 약 665MB, `bible-theater-exodus`
+  저장소(출애굽기 1~21장)가 약 308MB입니다. GitHub Pages는 저장소마다 1GB까지, 파일 하나는
+  100MB까지 괜찮습니다. 그래서 출애굽기는 `bible-theater-exodus` 에 따로 담고 있습니다.
 - 성경 본문(개역한글판 66권 31,101절)이 `index.html` 안에 들어 있어서, 검색은 인터넷 없이도
   되지만 그림·소리는 인터넷에서 받아옵니다.
 - `adult/` 와 `kids/` 의 `index.html` 은 미니앱 원본과 **똑같은 파일**입니다(수정 없음).

@@ -4567,6 +4567,37 @@
         };
       })
     },
+    ex31: {
+      label: "출애굽기 31장",
+      verses: [
+        { num: 1, text: "여호와께서 모세에게 일러 가라사대" },
+        { num: 2, text: "내가 유다 지파 훌의 손자요 우리의 아들인 브살렐을 지명하여 부르고" },
+        { num: 3, text: "하나님의 신을 그에게 충만하게 하여 지혜와 총명과 지식과 여러가지 재주로" },
+        { num: 4, text: "공교한 일을 연구하여 금과 은과 놋으로 만들게 하며" },
+        { num: 5, text: "보석을 깎아 물리며 나무를 새겨서 여러가지 일을 하게 하고" },
+        { num: 6, text: "내가 또 단 지파 아히사막의 아들 오홀리압을 세워 그와 함께 하게 하며 무릇 지혜로운 마음이 있는 자에게 내가 지혜를 주어 그들로 내가 네게 명한 것을 다 만들게 할찌니" },
+        { num: 7, text: "곧 회막과 증거궤와 그 위의 속죄소와 회막의 모든 기구와" },
+        { num: 8, text: "상과 그 기구와 정금 등대와 그 모든 기구와 분향단과" },
+        { num: 9, text: "번제단과 그 모든 기구와 물두멍과 그 받침과" },
+        { num: 10, text: "제사직을 행할 때에 입는 공교히 짠 의복 곧 제사장 아론의 성의와 그 아들들의 옷과" },
+        { num: 11, text: "관유와 성소의 향기로운 향이라 무릇 내가 네게 명한대로 그들이 만들찌니라" },
+        { num: 12, text: "여호와께서 모세에게 일러 가라사대" },
+        { num: 13, text: "너는 이스라엘 자손에게 고하여 이르기를 너희는 나의 안식일을 지키라 이는 나와 너희 사이에 너희 대대의 표징이니 나는 너희를 거룩하게 하는 여호와인줄 너희로 알게 함이라" },
+        { num: 14, text: "너희는 안식일을 지킬찌니 이는 너희에게 성일이 됨이라 무릇 그 날을 더럽히는 자는 죽일찌며 무릇 그 날에 일하는 자는 그 백성 중에서 그 생명이 끊쳐지리라" },
+        { num: 15, text: "엿새 동안은 일할 것이나 제 칠일은 큰 안식일이니 여호와께 거룩한 것이라 무릇 안식일에 일하는 자를 반드시 죽일찌니라" },
+        { num: 16, text: "이같이 이스라엘 자손이 안식일을 지켜서 그것으로 대대로 영원한 언약을 삼을 것이니" },
+        { num: 17, text: "이는 나와 이스라엘 자손 사이에 영원한 표징이며 나 여호와가 엿새 동안에 천지를 창조하고 제 칠일에 쉬어 평안하였음이니라 하라" },
+        { num: 18, text: "여호와께서 시내산 위에서 모세에게 이르시기를 마치신 때에 증거판 둘을 모세에게 주시니 이는 돌판이요 하나님이 친히 쓰신 것이더라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "출애굽기 31장 " + v.num + "절",
+          img: EXODUS_MEDIA + "images/ex31_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/ex31_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -4588,7 +4619,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -5207,6 +5238,7 @@
     if (bi === 1 && ci === 27) return "ex28";
     if (bi === 1 && ci === 28) return "ex29";
     if (bi === 1 && ci === 29) return "ex30";
+    if (bi === 1 && ci === 30) return "ex31";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -5603,6 +5635,7 @@
     ex28: { bi: 1, ci: 27, bookName: "출애굽기", chapLabel: "28장", sub: "43절" },
     ex29: { bi: 1, ci: 28, bookName: "출애굽기", chapLabel: "29장", sub: "46절" },
     ex30: { bi: 1, ci: 29, bookName: "출애굽기", chapLabel: "30장", sub: "38절" },
+    ex31: { bi: 1, ci: 30, bookName: "출애굽기", chapLabel: "31장", sub: "18절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -5707,6 +5740,7 @@
     if (bi === 1 && ci === 27) return "ex28";
     if (bi === 1 && ci === 28) return "ex29";
     if (bi === 1 && ci === 29) return "ex30";
+    if (bi === 1 && ci === 30) return "ex31";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

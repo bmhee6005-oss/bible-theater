@@ -5081,6 +5081,36 @@
         };
       })
     },
+    lev03: {
+      label: "레위기 3장",
+      verses: [
+        { num: 1, text: "사람이 만일 화목제의 희생을 예물로 드리되 소로 드리려거든 수컷이나 암컷이나 흠 없는 것으로 여호와 앞에 드릴찌니" },
+        { num: 2, text: "그 예물의 머리에 안수하고 회막 문에서 잡을 것이요 아론의 자손 제사장들은 그 피를 제단 사면에 뿌릴 것이며" },
+        { num: 3, text: "그는 또 그 화목제의 희생 중에서 여호와께 화제를 드릴찌니 곧 내장에 덮인 기름과 내장에 붙은 모든 기름과" },
+        { num: 4, text: "두 콩팥과 그 위의 기름 곧 허리 근방에 있는 것과 간에 덮인 꺼풀을 콩팥과 함께 취할 것이요" },
+        { num: 5, text: "아론의 자손은 그것을 단 윗 불 위에 있는 나무 위 번제물 위에 사를찌니 이는 화제라 여호와께 향기로운 냄새니라" },
+        { num: 6, text: "만일 여호와께 예물로 드리는 화목제의 희생이 양이면 수컷이나 암컷이나 흠 없는 것으로 드릴찌며" },
+        { num: 7, text: "만일 예물로 드리는 것이 어린 양이면 그것을 여호와 앞으로 끌어다가" },
+        { num: 8, text: "그 예물의 머리에 안수하고 회막 앞에서 잡을 것이요 아론의 자손은 그 피를 단 사면에 뿌릴 것이며" },
+        { num: 9, text: "그는 그 화목제의 희생 중에서 여호와께 화제를 드릴찌니 그 기름 곧 미려골에서 벤바 기름진 꼬리와 내장에 덮인 기름과 내장에 붙은 모든 기름과" },
+        { num: 10, text: "두 콩팥과 그 위의 기름 곧 허리 근방에 있는 것과 간에 덮인 꺼풀을 콩팥과 함께 취할 것이요" },
+        { num: 11, text: "제사장은 그것을 단 위에 불사를찌니 이는 화제로 여호와께 드리는 식물이니라" },
+        { num: 12, text: "만일 예물이 염소면 그것을 여호와 앞으로 끌어다가" },
+        { num: 13, text: "그 머리에 안수하고 회막 앞에서 잡을 것이요 아론의 자손은 그 피를 단 사면에 뿌릴 것이며" },
+        { num: 14, text: "그는 그 중에서 예물을 취하여 여호와께 화제를 드릴찌니 곧 내장에 덮인 기름과 내장에 붙은 모든 기름과" },
+        { num: 15, text: "두 콩팥과 그 위의 기름 곧 허리 근방에 있는 것과 간에 덮인 꺼풀을 콩팥과 함께 취할 것이요" },
+        { num: 16, text: "제사장은 그것을 단 위에 불사를찌니 이는 화제로 드리는 식물이요 향기로운 냄새라 모든 기름은 여호와의 것이니라" },
+        { num: 17, text: "너희는 기름과 피를 먹지 말라 이는 너희 모든 처소에서 대대로 영원한 규례니라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "레위기 3장 " + v.num + "절",
+          img: EXODUS_MEDIA + "images/lev03_v" + v.num + ".jpg",
+          audio: EXODUS_MEDIA + "audio/lev03_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -5102,7 +5132,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -5733,6 +5763,7 @@
     if (bi === 1 && ci === 39) return "ex40";
     if (bi === 2 && ci === 0) return "lev01";
     if (bi === 2 && ci === 1) return "lev02";
+    if (bi === 2 && ci === 2) return "lev03";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -6141,6 +6172,7 @@
     ex40: { bi: 1, ci: 39, bookName: "출애굽기", chapLabel: "40장", sub: "38절" },
     lev01: { bi: 2, ci: 0, bookName: "레위기", chapLabel: "1장", sub: "17절" },
     lev02: { bi: 2, ci: 1, bookName: "레위기", chapLabel: "2장", sub: "16절" },
+    lev03: { bi: 2, ci: 2, bookName: "레위기", chapLabel: "3장", sub: "17절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -6257,6 +6289,7 @@
     if (bi === 1 && ci === 39) return "ex40";
     if (bi === 2 && ci === 0) return "lev01";
     if (bi === 2 && ci === 1) return "lev02";
+    if (bi === 2 && ci === 2) return "lev03";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

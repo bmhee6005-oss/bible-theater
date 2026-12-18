@@ -3602,6 +3602,31 @@
         audio: LEVITICUS_MEDIA + "audio/lev16_v" + v.num + ".mp3"
       }))
     },
+    lev17: {
+      label: "레위기 17장",
+      verses: [
+        { num: 1, text: "여호와께서 모세에게 일러 가라사대" },
+        { num: 2, text: "아론과 그 아들들과 이스라엘 모든 자손에게 고하여 그들에게 이르기를 여호와의 명령이 이러하시다 하라" },
+        { num: 3, text: "무릇 이스라엘 집의 누구든지 소나 어린 양이나 염소를 진 안에서 잡든지 진 밖에서 잡든지" },
+        { num: 4, text: "먼저 회막문으로 끌어다가 여호와의 장막 앞에서 여호와께 예물로 드리지 아니하는 자는 피흘린 자로 여길 것이라 그가 피를 흘렸은즉 자기 백성 중에서 끊쳐지리라" },
+        { num: 5, text: "그런즉 이스라엘 자손이 들에서 잡던 희생을 회막문 여호와께로 끌어다가 제사장에게 주어 화목제로 여호와께 드려야 할 것이요" },
+        { num: 6, text: "제사장은 그 피를 회막문 여호와의 단에 뿌리고 그 기름을 불살라 여호와께 향기로운 냄새가 되게 할 것이라" },
+        { num: 7, text: "그들은 전에 음란히 섬기던 수염소에게 다시 제사하지 말 것이니라 이는 그들이 대대로 지킬 영원한 규례니라" },
+        { num: 8, text: "너는 또 그들에게 이르라 무릇 이스라엘 집 사람이나 혹시 그들 중에 우거하는 타국인이 번제나 희생을 드리되" },
+        { num: 9, text: "회막문으로 가져다가 여호와께 드리지 아니하면 그는 백성 중에서 끊쳐지리라" },
+        { num: 10, text: "무릇 이스라엘 집 사람이나 그들 중에 우거하는 타국인 중에 어떤 피든지 먹는 자가 있으면 내가 그 피 먹는 사람에게 진노하여 그를 백성 중에서 끊으리니" },
+        { num: 11, text: "육체의 생명은 피에 있음이라 내가 이 피를 너희에게 주어 단에 뿌려 너희의 생명을 위하여 속하게 하였나니 생명이 피에 있으므로 피가 죄를 속하느니라" },
+        { num: 12, text: "그러므로 내가 이스라엘 자손에게 말하기를 너희 중에 아무도 피를 먹지 말며 너희 중에 우거하는 타국인이라도 피를 먹지 말라 하였나니" },
+        { num: 13, text: "무릇 이스라엘 자손이나 그들 중에 우거하는 타국인이 먹을만한 짐승이나 새를 사냥하여 잡거든 그 피를 흘리고 흙으로 덮을찌니라" },
+        { num: 14, text: "모든 생물은 그 피가 생명과 일체라 그러므로 내가 이스라엘 자손에게 이르기를 너희는 어느 육체의 피든지 먹지 말라 하였나니 모든 육체의 생명은 그 피인즉 무릇 피를 먹는 자는 끊쳐지리라" },
+        { num: 15, text: "무릇 스스로 죽은 것이나 들짐승에게 찢겨 죽은 것을 먹은 자는 본토인이나 타국인이나 물론하고 그 옷을 빨고 물로 몸을 씻을 것이며 저녁까지 부정하고 그 후에 정하려니와" },
+        { num: 16, text: "그가 빨지 아니하거나 몸을 물로 씻지 아니하면 죄를 당하리라" }
+      ].map(v => Object.assign(v, {
+        ref: "레위기 17장 " + v.num + "절",
+        img: LEVITICUS_MEDIA + "images/lev17_v" + v.num + ".jpg",
+        audio: LEVITICUS_MEDIA + "audio/lev17_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -5333,7 +5358,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -5964,6 +5989,7 @@
     if (bi === 2 && ci === 13) return "lev14";
     if (bi === 2 && ci === 14) return "lev15";
     if (bi === 2 && ci === 15) return "lev16";
+    if (bi === 2 && ci === 16) return "lev17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -6382,6 +6408,7 @@
     lev14: { bi: 2, ci: 13, bookName: "레위기", chapLabel: "14장", sub: "57절" },
     lev15: { bi: 2, ci: 14, bookName: "레위기", chapLabel: "15장", sub: "33절" },
     lev16: { bi: 2, ci: 15, bookName: "레위기", chapLabel: "16장", sub: "34절" },
+    lev17: { bi: 2, ci: 16, bookName: "레위기", chapLabel: "17장", sub: "16절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -6512,6 +6539,7 @@
     if (bi === 2 && ci === 13) return "lev14";
     if (bi === 2 && ci === 14) return "lev15";
     if (bi === 2 && ci === 15) return "lev16";
+    if (bi === 2 && ci === 16) return "lev17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

@@ -8,8 +8,8 @@
 ```
 holyletter-web/
 ├── index.html      ← 첫 화면 (어른용 / 어린이용 고르기)
-├── adult/          ← 어른용 말씀극장 (index.html + 창세기 1~50장·시편 23편 그림 1,539장 + 낭독 1,540개(배경음 포함) · 출애굽기 1~40장은 bible-theater-exodus, 레위기 1~24장은 bible-theater-leviticus 에서 불러옴)
-├── kids/           ← 어린이용 말씀극장 (index.html + 창세기 1~50장·시편 23편 그림 1,539장 + 낭독 1,540개(배경음 포함) · 출애굽기 1~40장은 bible-theater-exodus, 레위기 1~24장은 bible-theater-leviticus 에서 불러옴)
+├── adult/          ← 어른용 말씀극장 (index.html + 창세기 1~50장·시편 23편 그림 1,539장 + 낭독 1,540개(배경음 포함) · 출애굽기 1~40장은 bible-theater-exodus, 레위기 1~25장은 bible-theater-leviticus 에서 불러옴)
+├── kids/           ← 어린이용 말씀극장 (index.html + 창세기 1~50장·시편 23편 그림 1,539장 + 낭독 1,540개(배경음 포함) · 출애굽기 1~40장은 bible-theater-exodus, 레위기 1~25장은 bible-theater-leviticus 에서 불러옴)
 ├── .nojekyll       ← GitHub Pages가 파일을 그대로 내보내도록 하는 빈 파일 (지우지 마세요)
 └── README.md       ← 이 안내문 (없어도 됩니다)
 ```
@@ -38,12 +38,12 @@ holyletter-web/
 - 첫 화면에서 **어른용으로 열기** / **어린이용으로 열기** 를 눌러 두 앱이 열리는지
 - 소리가 나는지 (휴대폰 음량), 그림이 보이는지
 - 🔍 **말씀 찾기** 에서 `요 3:16`, `사랑` 을 넣어 결과가 나오는지
-- 상단 `[📖 레위기 ▾] [🎬 24장 ▾ 23절]` 에서 장을 고르고, `이어듣기`로 다음 장(레위기 24장 → 시편 23편)이 자동으로 넘어가는지
+- 상단 `[📖 레위기 ▾] [🎬 25장 ▾ 55절]` 에서 장을 고르고, `이어듣기`로 다음 장(레위기 25장 → 시편 23편)이 자동으로 넘어가는지
 
 ## 알아두실 점
 
 - 그림·낭독 용량은 이 저장소(창세기 1~50장 + 시편 23편)가 약 666MB, `bible-theater-exodus`
-  저장소(출애굽기 1~40장)가 약 627MB, `bible-theater-leviticus` 저장소(레위기 1~24장)가 약 397MB입니다. GitHub Pages는 저장소마다 1GB까지, 파일 하나는
+  저장소(출애굽기 1~40장)가 약 627MB, `bible-theater-leviticus` 저장소(레위기 1~25장)가 약 429MB입니다. GitHub Pages는 저장소마다 1GB까지, 파일 하나는
   100MB까지 괜찮습니다. 그래서 출애굽기는 `bible-theater-exodus` 에, 레위기는 `bible-theater-leviticus` 에 따로 담고 있습니다.
 - 성경 본문(개역한글판 66권 31,101절)이 `index.html` 안에 들어 있어서, 검색은 인터넷 없이도
   되지만 그림·소리는 인터넷에서 받아옵니다.

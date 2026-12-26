@@ -8637,6 +8637,41 @@
         };
       })
     },
+    deut16: {
+      label: "신명기 16장",
+      verses: [
+        { num: 1, text: "아빕월을 지켜 네 하나님 여호와의 유월절 예식을 행하라 이는 아빕월에 네 하나님 여호와께서 밤에 너를 애굽에서 인도하여 내셨음이라" },
+        { num: 2, text: "여호와께서 그 이름을 두시려고 택하신 곳에서 우양으로 네 하나님 여호와께 유월절 제사를 드리되" },
+        { num: 3, text: "유교병을 그것과 아울러 먹지 말고 칠일 동안은 무교병 곧 고난의 떡을 그것과 아울러 먹으라 이는 네가 애굽 땅에서 급속히 나왔음이니 이같이 행하여 너의 평생에 항상 네가 애굽 땅에서 나온 날을 기억할 것이니라" },
+        { num: 4, text: "그 칠일 동안에는 네 사경 내에 누룩이 보이지 않게 할 것이요 또 네가 첫날 해 질 때에 제사드린 고기를 밤을 지내어 아침까지 두지 말것이며" },
+        { num: 5, text: "유월절 제사를 네 하나님 여호와께서 네게 주신 각 성에서 드리지 말고" },
+        { num: 6, text: "오직 네 하나님 여호와께서 그 이름을 두시려고 택하신 곳에서 네가 애굽에서 나오던 시각 곧 초저녁 해 질 때에 드리고" },
+        { num: 7, text: "네 하나님 여호와께서 택하신 곳에서 그 고기를 구워먹고 아침에 네 장막으로 돌아갈 것이니라" },
+        { num: 8, text: "너는 육일 동안은 무교병을 먹고 제 칠일에 네 하나님 여호와 앞에 성회로 모이고 아무 노동도 하지 말찌니라" },
+        { num: 9, text: "칠주를 계수할찌니 곡식에 낫을 대는 첫날부터 칠주를 계수하여" },
+        { num: 10, text: "네 하나님 여호와 앞에 칠칠절을 지키되 네 하나님 여호와께서 네게 복을 주신대로 네 힘을 헤아려 자원하는 예물을 드리고" },
+        { num: 11, text: "너와 네 자녀와 노비와 네 성중에 거하는 레위인과 및 너희 중에 있는 객과 고아와 과부가 함께 네 하나님 여호와께서 그 이름을 두시려고 택하신 곳에서 네 하나님 여호와 앞에서 즐거워 할찌니라" },
+        { num: 12, text: "너는 애굽에서 종 되었던 것을 기억하고 이 규례를 지켜 행할찌니라" },
+        { num: 13, text: "너희 타작 마당과 포도주 틀의 소출을 수장한 후에 칠일 동안 초막절을 지킬 것이요" },
+        { num: 14, text: "절기를 지킬 때에는 너와 네 자녀와 노비와 네 성중에 거하는 레위인과 객과 고아와 과부가 함께 연락하되" },
+        { num: 15, text: "네 하나님 여호와께서 택하신 곳에서 너는 칠일 동안 네 하나님 여호와 앞에서 절기를 지키고 네 하나님 여호와께서 네 모든 물산과 네 손을 댄 모든 일에 복 주실 것을 인하여 너는 온전히 즐거워할찌니라" },
+        { num: 16, text: "너희 중 모든 남자는 일년 삼차 곧 무교절과 칠칠절과 초막절에 네 하나님 여호와의 택하신 곳에서 여호와께 보이되 공수로 여호와께 보이지 말고" },
+        { num: 17, text: "각 사람이 네 하나님 여호와의 주신 복을 따라 그 힘대로 물건을 드릴찌니라" },
+        { num: 18, text: "네 하나님 여호와께서 네게 주시는 각 성에서 네 지파를 따라 재판장과 유사를 둘것이요 그들은 공의로 백성을 재판할 것이니라" },
+        { num: 19, text: "너는 굽게 판단하지 말며 사람을 외모로 보지 말며 또 뇌물을 받지 말라 뇌물은 지혜자의 눈을 어둡게 하고 의인의 말을 굽게 하느니라" },
+        { num: 20, text: "너는 마땅히 공의만 좇으라 그리하면 네가 살겠고 네 하나님 여호와께서 네게 주시는 땅을 얻으리라" },
+        { num: 21, text: "네 하나님 여호와를 위하여 쌓은 단 곁에 아무 나무로든지 아세라상을 세우지 말며" },
+        { num: 22, text: "자기를 위하여 주상을 세우지 말라 네 하나님 여호와께서 미워하시느니라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "신명기 16장 " + v.num + "절",
+          img: DEUT_MEDIA + "images/deut16_v" + v.num + ".jpg",
+          audio: DEUT_MEDIA + "audio/deut16_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -8658,7 +8693,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -9365,6 +9400,7 @@
     if (bi === 4 && ci === 12) return "deut13";
     if (bi === 4 && ci === 13) return "deut14";
     if (bi === 4 && ci === 14) return "deut15";
+    if (bi === 4 && ci === 15) return "deut16";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -9849,6 +9885,7 @@
     deut13: { bi: 4, ci: 12, bookName: "신명기", chapLabel: "13장", sub: "18절" },
     deut14: { bi: 4, ci: 13, bookName: "신명기", chapLabel: "14장", sub: "29절" },
     deut15: { bi: 4, ci: 14, bookName: "신명기", chapLabel: "15장", sub: "23절" },
+    deut16: { bi: 4, ci: 15, bookName: "신명기", chapLabel: "16장", sub: "22절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -10041,6 +10078,7 @@
     if (bi === 4 && ci === 12) return "deut13";
     if (bi === 4 && ci === 13) return "deut14";
     if (bi === 4 && ci === 14) return "deut15";
+    if (bi === 4 && ci === 15) return "deut16";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

@@ -6361,6 +6361,36 @@
         audio: DEUT_MEDIA + "audio/deut18_v" + v.num + ".mp3"
       }))
     },
+    deut19: {
+      label: "신명기 19장",
+      verses: [
+        { num: 1, text: "네 하나님 여호와께서 이 열국을 멸절하시고 네 하나님 여호와께서 그 땅을 네게 주시므로 네가 필경 그것을 얻고 그들의 각 성읍과 각 가옥에 거할 때에" },
+        { num: 2, text: "네 하나님 여호와께서 네게 기업으로 주신 땅 가운데서 세 성읍을 너를 위하여 구별하고" },
+        { num: 3, text: "네 하나님 여호와께서 네게 유업으로 주시는 땅의 전체를 삼구로 분하여 그 도로를 닦고 무릇 살인자를 그 성읍으로 도피케 하라" },
+        { num: 4, text: "살인자가 그리로 도피하여 살만한 경위는 이러하니 곧 누구든지 본래 혐원이 없이 부지중에 그 이웃을 죽인 일," },
+        { num: 5, text: "가령 사람이 그 이웃과 함께 벌목하러 삼림에 들어가서 손에 도끼를 들고 벌목하려고 찍을 때에 도끼가 자루에서 빠져 그 이웃을 맞춰 그로 죽게함 같은 것이라 이런 사람은 그 성읍중 하나로 도피하여 생명을 보존할 것이니라" },
+        { num: 6, text: "그 사람이 그에게 본래 혐원이 없으니 죽이기에 합당치 아니하나 두렵건대 보수자의 마음이 뜨거워서 살인자를 따르는데 그 가는 길이 멀면 그를 따라 미쳐서 죽일까 하노라" },
+        { num: 7, text: "그러므로 내가 네게 명하기를 세 성읍을 너를 위하여 구별하라 하노라" },
+        { num: 8, text: "네 하나님 여호와께서 네 열조에게 맹세하신대로 네 지경을 넓혀 네 열조에게 주리라고 말씀하신 땅을 다 네게 주실 때" },
+        { num: 9, text: "또 네가 나의 오늘날 네게 명하는 이 모든 명령을 지켜 행하여 네 하나님 여호와를 사랑하고 항상 그 길로 행할 때에는 이 셋 외에 세 성읍을 더하여" },
+        { num: 10, text: "네 하나님 여호와께서 네게 기업으로 주시는 땅에서 무죄한 피를 흘림이 없게 하라 이같이 하면 그 피가 네게로 돌아가지 아니하리라" },
+        { num: 11, text: "그러나 만일 사람이 그 이웃을 미워하여 엎드려 그를 기다리다가 일어나 쳐서 그 생명을 상하여 죽게 하고 이 한 성읍으로 도피하거든" },
+        { num: 12, text: "그 본 성읍 장로들이 사람을 보내어 그를 거기서 잡아다가 보수자의 손에 넘겨 죽이게 할 것이라" },
+        { num: 13, text: "네 눈이 그를 긍휼히 보지 말고 무죄한 피 흘린 죄를 이스라엘에서 제하라 그리하면 네게 복이 있으리라" },
+        { num: 14, text: "네 하나님 여호와께서 네게 주어 얻게 하시는 땅 곧 네 기업 된 소유의 땅에서 선인의 정한 네 이웃의 경계표를 이동하지 말찌니라" },
+        { num: 15, text: "사람이 아무 악이든지 무릇 범한 죄는 한 증인으로만 정할 것이 아니요 두 증인의 입으로나 세 증인의 입으로 그 사건을 확정할 것이며" },
+        { num: 16, text: "만일 위증하는 자가 있어 아무 사람이 악을 행하였다 말함이 있으면" },
+        { num: 17, text: "그 논쟁하는 양방이 같이 하나님 앞에 나아가 당시 제사장과 재판장 앞에 설 것이요" },
+        { num: 18, text: "재판장은 자세히 사실하여 그 증인이 위증인이라 그 형제를 거짓으로 무함한 것이 판명되거든" },
+        { num: 19, text: "그가 그 형제에게 행하려고 꾀한대로 그에게 행하여 너희 중에서 악을 제하라" },
+        { num: 20, text: "그리하면 그 남은 자들이 듣고 두려워하여 이 후부터는 이런 악을 너희 중에서 다시 행하지 아니하리라" },
+        { num: 21, text: "네 눈이 긍휼히 보지 말라 생명은 생명으로, 눈은 눈으로, 이는 이로, 손은 손으로, 발은 발로니라" }
+      ].map(v => Object.assign(v, {
+        ref: "신명기 19장 " + v.num + "절",
+        img: DEUT_MEDIA + "images/deut19_v" + v.num + ".jpg",
+        audio: DEUT_MEDIA + "audio/deut19_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -8092,7 +8122,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -8788,6 +8818,7 @@
     if (bi === 4 && ci === 15) return "deut16";
     if (bi === 4 && ci === 16) return "deut17";
     if (bi === 4 && ci === 17) return "deut18";
+    if (bi === 4 && ci === 18) return "deut19";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -9271,6 +9302,7 @@
     deut16: { bi: 4, ci: 15, bookName: "신명기", chapLabel: "16장", sub: "22절" },
     deut17: { bi: 4, ci: 16, bookName: "신명기", chapLabel: "17장", sub: "20절" },
     deut18: { bi: 4, ci: 17, bookName: "신명기", chapLabel: "18장", sub: "22절" },
+    deut19: { bi: 4, ci: 18, bookName: "신명기", chapLabel: "19장", sub: "21절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -9466,6 +9498,7 @@
     if (bi === 4 && ci === 15) return "deut16";
     if (bi === 4 && ci === 16) return "deut17";
     if (bi === 4 && ci === 17) return "deut18";
+    if (bi === 4 && ci === 18) return "deut19";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

@@ -6060,6 +6060,37 @@
         audio: DEUT_MEDIA + "audio/deut09_v" + v.num + ".mp3"
       }))
     },
+    deut10: {
+      label: "신명기 10장",
+      verses: [
+        { num: 1, text: "그 때에 여호와께서 내게 이르시기를 너는 처음과 같은 두 돌판을 다듬어 가지고 산에 올라 내게로 나아오고 또 나무궤 하나를 만들라" },
+        { num: 2, text: "네가 깨뜨린 처음 판에 쓴 말을 내가 그 판에 쓰리니 너는 그것을 그 궤에 넣으라 하시기로" },
+        { num: 3, text: "내가 싯딤나무로 궤를 만들고 처음 것과 같은 돌판 둘을 다듬어 손에 들고 산에 오르매" },
+        { num: 4, text: "여호와께서 그 총회날에 산 위 불 가운데서 너희에게 이르신 십계명을 처음과 같이 그 판에 쓰시고 그것을 내게 주시기로" },
+        { num: 5, text: "내가 돌이켜 산에서 내려와서 여호와께서 내게 명하신 대로 그 판을 내가 만든 궤에 넣었더니 지금까지 있느니라" },
+        { num: 6, text: "(이스라엘 자손이 브에롯 브네야아간에서 발행하여 모세라에 이르러서는 아론이 거기서 죽고 거기 장사되었고 그 아들 엘르아살이 그를 이어 제사장의 직임을 행하였으며" },
+        { num: 7, text: "또 거기서 발행하여 굿고다에 이르고 굿고다에서 발행하여 욧바다에 이른즉 그 땅에는 시내가 많았었으며" },
+        { num: 8, text: "그 때에 여호와께서 레위 지파를 구별하여 여호와의 언약 궤를 메이며 여호와 앞에 서서 그를 섬기며 또 여호와의 이름으로 축복하게 하셨고 그 일은 오늘날까지 이르느니라" },
+        { num: 9, text: "그러므로 레위는 그 형제 중에 분깃이 없으며 기업이 없고 네 하나님 여호와께서 그에게 말씀하심 같이 여호와가 그의 기업이시니라)" },
+        { num: 10, text: "내가 처음과 같이 사십 주야를 산에 유하였고 그 때에도 여호와께서 내 말을 들으사 너를 참아 멸하지 아니하시고" },
+        { num: 11, text: "여호와께서 내게 이르시되 일어나서 백성 앞서 진행하라 내가 그들에게 주리라고 그 열조에게 맹세한 땅에 그들이 들어가서 그것을 얻으리라 하셨느니라" },
+        { num: 12, text: "이스라엘아 네 하나님 여호와께서 네게 요구하시는 것이 무엇이냐 곧 네 하나님 여호와를 경외하여 그 모든 도를 행하고 그를 사랑하며 마음을 다하고 성품을 다하여 네 하나님 여호와를 섬기고" },
+        { num: 13, text: "내가 오늘날 네 행복을 위하여 네게 명하는 여호와의 명령과 규례를 지킬 것이 아니냐" },
+        { num: 14, text: "하늘과 모든 하늘의 하늘과 땅과 그 위의 만물은 본래 네 하나님 여호와께 속한 것이로되" },
+        { num: 15, text: "여호와께서 오직 네 열조를 기뻐하시고 그들을 사랑하사 그 후손 너희를 만민 중에서 택하셨음이 오늘날과 같으니라" },
+        { num: 16, text: "그러므로 너희는 마음에 할례를 행하고 다시는 목을 곧게 하지 말라" },
+        { num: 17, text: "너희의 하나님 여호와는 신의 신이시며 주의 주시요 크고 능하시며 두려우신 하나님이시라 사람을 외모로 보지 아니하시며 뇌물을 받지 아니하시고" },
+        { num: 18, text: "고아와 과부를 위하여 신원하시며 나그네를 사랑하사 그에게 식물과 의복을 주시나니" },
+        { num: 19, text: "너희는 나그네를 사랑하라 전에 너희도 애굽 땅에서 나그네 되었었음이니라" },
+        { num: 20, text: "네 하나님 여호와를 경외하여 그를 섬기며 그에게 친근히 하고 그 이름으로 맹세하라" },
+        { num: 21, text: "그는 네 찬송이시요 네 하나님이시라 네가 목도한바 이같이 크고 두려운 일을 너를 위하여 행하셨느니라" },
+        { num: 22, text: "애굽에 내려간 네 열조가 겨우 칠십인이었으나 이제는 네 하나님 여호와께서 너를 하늘의 별 같이 많게 하셨느니라" }
+      ].map(v => Object.assign(v, {
+        ref: "신명기 10장 " + v.num + "절",
+        img: DEUT_MEDIA + "images/deut10_v" + v.num + ".jpg",
+        audio: DEUT_MEDIA + "audio/deut10_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -7791,7 +7822,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -8478,6 +8509,7 @@
     if (bi === 4 && ci === 6) return "deut7";
     if (bi === 4 && ci === 7) return "deut8";
     if (bi === 4 && ci === 8) return "deut9";
+    if (bi === 4 && ci === 9) return "deut10";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -8952,6 +8984,7 @@
     deut7: { bi: 4, ci: 6, bookName: "신명기", chapLabel: "7장", sub: "26절" },
     deut8: { bi: 4, ci: 7, bookName: "신명기", chapLabel: "8장", sub: "20절" },
     deut9: { bi: 4, ci: 8, bookName: "신명기", chapLabel: "9장", sub: "29절" },
+    deut10: { bi: 4, ci: 9, bookName: "신명기", chapLabel: "10장", sub: "22절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -9138,6 +9171,7 @@
     if (bi === 4 && ci === 6) return "deut7";
     if (bi === 4 && ci === 7) return "deut8";
     if (bi === 4 && ci === 8) return "deut9";
+    if (bi === 4 && ci === 9) return "deut10";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

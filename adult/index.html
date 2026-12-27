@@ -7070,6 +7070,30 @@
         audio: JOSH_MEDIA + "audio/josh04_v" + v.num + ".mp3"
       }))
     },
+    josh05: {
+      label: "여호수아 5장",
+      verses: [
+        { num: 1, text: "요단 서편의 아모리 사람의 모든 왕과 해변의 가나안 사람의 모든 왕이 여호와께서 요단 물을 이스라엘 자손들 앞에서 말리시고 우리를 건네셨음을 듣고 마음이 녹았고 이스라엘 자손들의 연고로 정신을 잃었더라" },
+        { num: 2, text: "그 때에 여호와께서 여호수아에게 이르시되 너는 부싯돌로 칼을 만들어 이스라엘 자손들에게 다시 할례를 행하라 하시매" },
+        { num: 3, text: "여호수아가 부싯돌로 칼을 만들어 할례산에서 이스라엘 자손들에게 할례를 행하니라" },
+        { num: 4, text: "여호수아가 할례를 시행한 까닭은 이것이니 애굽에서 나온 모든 백성 중 남자 곧 모든 군사는 애굽에서 나온 후 광야 노중에서 죽었는데" },
+        { num: 5, text: "그 나온 백성은 다 할례를 받았으나 오직 애굽에서 나온 후 광야 노중에서 난 자는 할례를 받지 못하였음이라" },
+        { num: 6, text: "이스라엘 자손들이 여호와의 말씀을 청종치 아니하므로 여호와께서 그들에게 대하여 맹세하사 그들의 열조에게 맹세하여 우리에게 주마 하신 땅 곧 젖과 꿀이 흐르는 땅을 그들로 보지 못하게 하리라 하시매 애굽에서 나온 족속 곧 군사들이 다 멸절하기까지 사십년 동안을 광야에 행하였더니" },
+        { num: 7, text: "그들의 대를 잇게 하신 이 자손에게 여호수아가 할례를 행하였으니 길에서는 그들에게 할례를 행치 못하였으므로 할례 없는 자가 되었음이었더라" },
+        { num: 8, text: "온 백성에게 할례 행하기를 필하매 백성이 진중 각 처소에 처하여 낫기를 기다릴 때에" },
+        { num: 9, text: "여호와께서 여호수아에게 이르시되 내가 오늘날 애굽의 수치를 너희에게서 굴러가게 하였다 하셨으므로 그곳 이름을 오늘까지 길갈이라 하느니라" },
+        { num: 10, text: "이스라엘 자손들이 길갈에 진 쳤고 그 달 십 사일 저녁에는 여리고 평지에서 유월절을 지켰고" },
+        { num: 11, text: "유월절 이튿날에 그 땅 소산을 먹되 그 날에 무교병과 볶은 곡식을 먹었더니" },
+        { num: 12, text: "그 땅 소산을 먹은 다음 날에 만나가 그쳤으니 이스라엘 사람들이 다시는 만나를 얻지 못하였고 그 해에 가나안 땅의 열매를 먹었더라" },
+        { num: 13, text: "여호수아가 여리고에 가까왔을 때에 눈을 들어본즉 한 사람이 칼을 빼어 손에 들고 마주섰는지라 여호수아가 나아가서 그에게 묻되 너는 우리를 위하느냐 우리의 대적을 위하느냐" },
+        { num: 14, text: "그가 가로되 아니라 나는 여호와의 군대장관으로 이제 왔느니라 여호수아가 땅에 엎드려 절하고 가로되 나의 주여 종에게 무슨 말씀을 하려 하시나이까" },
+        { num: 15, text: "여호와의 군대장관이 여호수아에게 이르되 네 발에서 신을 벗으라 네가 선 곳은 거룩하니라 여호수아가 그대로 행하니라" }
+      ].map(v => Object.assign(v, {
+        ref: "여호수아 5장 " + v.num + "절",
+        img: JOSH_MEDIA + "images/josh05_v" + v.num + ".jpg",
+        audio: JOSH_MEDIA + "audio/josh05_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -8801,7 +8825,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -9517,6 +9541,7 @@
     if (bi === 5 && ci === 1) return "josh02";
     if (bi === 5 && ci === 2) return "josh03";
     if (bi === 5 && ci === 3) return "josh04";
+    if (bi === 5 && ci === 4) return "josh05";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -10020,6 +10045,7 @@
     josh02: { bi: 5, ci: 1, bookName: "여호수아", chapLabel: "2장", sub: "24절" },
     josh03: { bi: 5, ci: 2, bookName: "여호수아", chapLabel: "3장", sub: "17절" },
     josh04: { bi: 5, ci: 3, bookName: "여호수아", chapLabel: "4장", sub: "24절" },
+    josh05: { bi: 5, ci: 4, bookName: "여호수아", chapLabel: "5장", sub: "15절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -10235,6 +10261,7 @@
     if (bi === 5 && ci === 1) return "josh02";
     if (bi === 5 && ci === 2) return "josh03";
     if (bi === 5 && ci === 3) return "josh04";
+    if (bi === 5 && ci === 4) return "josh05";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

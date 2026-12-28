@@ -10004,6 +10004,29 @@
         };
       })
     },
+    josh16: {
+      label: "여호수아 16장",
+      verses: [
+        { num: 1, text: "요셉 자손이 제비 뽑은 것은 여리고 곁 요단 곧 여리고 물 동편 광야에서부터 나아가 여리고로 말미암아 올라가서 산지를 지나 벧엘에 이르고" },
+        { num: 2, text: "벧엘에서부터 루스로 나아가 아렉 사람의 경계로 지나 아다롯에 이르고" },
+        { num: 3, text: "서편으로 내려가서 야블렛 사람의 경계에 이르러 아래 벧 호론 곧 게셀에 미치고 그 끝은 바다라" },
+        { num: 4, text: "요셉의 자손 므낫세와 에브라임이 그 기업을 얻었더라" },
+        { num: 5, text: "에브라임 자손의 그 가족대로 얻은 것의 경계는 이러하니라 그 기업의 경계는 동으로 아다롯 앗달에서 윗 벧 호론에 이르고" },
+        { num: 6, text: "또 서편으로 나아가 북편 믹므다에 이르고 동편으로 돌아 다아낫 실로에 이르러 야노아 동편을 지나고" },
+        { num: 7, text: "야노아에서부터 아다롯과 나아라로 내려가서 여리고에 미치며 요단으로 나아가고" },
+        { num: 8, text: "또 답부아에서부터 서편으로 지나서 가나 시내에 미치나니 그 끝은 바다라 에브라임 자손의 지파가 그 가족대로 얻은 기업이 이러하였고" },
+        { num: 9, text: "그 외에 므낫세 자손의 기업 중에서 에브라임 자손을 위하여 구별한 모든 성읍과 촌락도 있었더라" },
+        { num: 10, text: "그들이 게셀에 거하는 가나안 사람을 쫓아내지 아니하였으므로 가나안 사람이 오늘날까지 에브라임 가운데 거하며 사역하는 종이 되니라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "여호수아 16장 " + v.num + "절",
+          img: JOSH2_MEDIA + "images/josh16_v" + v.num + ".jpg",
+          audio: JOSH2_MEDIA + "audio/josh16_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -10025,7 +10048,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "josh16", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -10766,6 +10789,7 @@
     if (bi === 5 && ci === 12) return "josh13";
     if (bi === 5 && ci === 13) return "josh14";
     if (bi === 5 && ci === 14) return "josh15";
+    if (bi === 5 && ci === 15) return "josh16";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -11284,6 +11308,7 @@
     josh13: { bi: 5, ci: 12, bookName: "여호수아", chapLabel: "13장", sub: "33절" },
     josh14: { bi: 5, ci: 13, bookName: "여호수아", chapLabel: "14장", sub: "15절" },
     josh15: { bi: 5, ci: 14, bookName: "여호수아", chapLabel: "15장", sub: "63절" },
+    josh16: { bi: 5, ci: 15, bookName: "여호수아", chapLabel: "16장", sub: "10절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -11510,6 +11535,7 @@
     if (bi === 5 && ci === 12) return "josh13";
     if (bi === 5 && ci === 13) return "josh14";
     if (bi === 5 && ci === 14) return "josh15";
+    if (bi === 5 && ci === 15) return "josh16";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

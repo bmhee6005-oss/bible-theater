@@ -8209,6 +8209,33 @@
         audio: JOSH2_MEDIA + "audio/judg9_v" + v.num + ".mp3"
       }))
     },
+    judg10: {
+      label: "사사기 10장",
+      verses: [
+        { num: 1, text: "아비멜렉의 후에 잇사갈 사람 도도의 손자 부아의 아들 돌라가 일어나서 이스라엘을 구원하니라 그가 에브라임 산지 사밀에 거하여" },
+        { num: 2, text: "이스라엘의 사사가 된지 이십 삼년만에 죽으매 사밀에 장사되었더라" },
+        { num: 3, text: "그 후에 길르앗 사람 야일이 일어나서 이십 이년 동안 이스라엘의 사사가 되니라" },
+        { num: 4, text: "그에게 아들 삼십이 있어 어린 나귀 삼십을 탔고 성읍 삼십을 두었었는데 그 성들은 길르앗 땅에 있고 오늘까지 하봇야일이라 칭하더라" },
+        { num: 5, text: "야일이 죽으매 가몬에 장사되었더라" },
+        { num: 6, text: "이스라엘 자손이 다시 여호와의 목전에 악을 행하여 바알들과 아스다롯과 아람의 신들과 시돈의 신들과 모압의 신들과 암몬 자손의 신들과 블레셋 사람의 신들을 섬기고 여호와를 버려 그를 섬기지 아니하므로" },
+        { num: 7, text: "여호와께서 이스라엘에게 진노하사 블레셋 사람의 손과 암몬 자손의 손에 파시매" },
+        { num: 8, text: "그들이 그 해부터 이스라엘 자손을 학대하니 요단 저편 길르앗 아모리 사람의 땅에 거한 이스라엘 자손이 십 팔년 동안 학대를 당하였고" },
+        { num: 9, text: "암몬 자손이 또 요단을 건너서 유다와 베냐민과 에브라임 족속을 치므로 이스라엘의 곤고가 심하였더라" },
+        { num: 10, text: "이스라엘 자손이 여호와께 부르짖어 가로되 우리가 우리 하나님을 버리고 바알들을 섬김으로 주께 범죄하였나이다" },
+        { num: 11, text: "여호와께서 이스라엘 자손에게 이르시되 내가 애굽 사람과 아모리 사람과 암몬 자손과 블레셋 사람에게서 너희를 구원하지 아니하였느냐" },
+        { num: 12, text: "또 시돈 사람과 아말렉 사람과 마온 사람이 너희를 압제할 때에 너희가 내게 부르짖으므로 내가 너희를 그들의 손에서 구원하였거늘" },
+        { num: 13, text: "너희가 나를 버리고 다른 신들을 섬기니 그러므로 내가 다시는 너희를 구원치 아니하리라" },
+        { num: 14, text: "가서 너희가 택한 신들에게 부르짖어서 너희 환난 때에 그들로 너희를 구원하게 하라" },
+        { num: 15, text: "이스라엘 자손이 여호와께 여짜오되 우리가 범죄하였사오니 주의 보시기에 좋은대로 우리에게 행하시려니와 오직 주께 구하옵나니 오늘날 우리를 건져내옵소서 하고" },
+        { num: 16, text: "자기 가운데서 이방 신들을 제하여 버리고 여호와를 섬기매 여호와께서 이스라엘의 곤고를 인하여 마음에 근심하시니라" },
+        { num: 17, text: "그 때에 암몬 자손이 모여서 길르앗에 진 쳤으므로 이스라엘 자손도 모여서 미스바에 진 치고" },
+        { num: 18, text: "길르앗 백성과 방백들이 서로 이르되 누가 먼저 나가서 암몬 자손과 싸움을 시작할꼬 그가 길르앗 모든 거민의 머리가 되리라 하니라" }
+      ].map(v => Object.assign(v, {
+        ref: "사사기 10장 " + v.num + "절",
+        img: JOSH2_MEDIA + "images/judg10_v" + v.num + ".jpg",
+        audio: JOSH2_MEDIA + "audio/judg10_v" + v.num + ".mp3"
+      }))
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -9940,7 +9967,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "josh16", "josh17", "josh18", "josh19", "josh20", "josh21", "josh22", "josh23", "josh24", "judg1", "judg2", "judg3", "judg4", "judg5", "judg6", "judg7", "judg8", "judg9", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "josh16", "josh17", "josh18", "josh19", "josh20", "josh21", "josh22", "josh23", "josh24", "judg1", "judg2", "judg3", "judg4", "judg5", "judg6", "judg7", "judg8", "judg9", "judg10", "ps23"];
 
   // 저장된 값 읽기 (기존 ps23_verse도 이어받음)
   function loadVerseIndex(book) {
@@ -10685,6 +10712,7 @@
     if (bi === 6 && ci === 6) return "judg7";
     if (bi === 6 && ci === 7) return "judg8";
     if (bi === 6 && ci === 8) return "judg9";
+    if (bi === 6 && ci === 9) return "judg10";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -11217,6 +11245,7 @@
     judg7: { bi: 6, ci: 6, bookName: "사사기", chapLabel: "7장", sub: "25절" },
     judg8: { bi: 6, ci: 7, bookName: "사사기", chapLabel: "8장", sub: "35절" },
     judg9: { bi: 6, ci: 8, bookName: "사사기", chapLabel: "9장", sub: "57절" },
+    judg10: { bi: 6, ci: 9, bookName: "사사기", chapLabel: "10장", sub: "18절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -11461,6 +11490,7 @@
     if (bi === 6 && ci === 6) return "judg7";
     if (bi === 6 && ci === 7) return "judg8";
     if (bi === 6 && ci === 8) return "judg9";
+    if (bi === 6 && ci === 9) return "judg10";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }

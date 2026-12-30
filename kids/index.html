@@ -11044,6 +11044,32 @@
         };
       })
     },
+    judg17: {
+      label: "사사기 17장",
+      verses: [
+        { num: 1, text: "에브라임 산지에 미가라 이름하는 사람이 있더니" },
+        { num: 2, text: "그 어미에게 이르되 어머니께서 은 일천 일백을 잃어버리셨으므로 저주하시고 내 귀에도 말씀하셨더니 보소서 그 은이 내게 있나이다 내가 그것을 취하였나이다 어미가 가로되 내 아들이 여호와께 복 받기를 원하노라 하니라" },
+        { num: 3, text: "미가가 은 일천 일백을 그 어미에게 도로 주매 어미가 가로되 내가 내 아들을 위하여 한 신상을 새기며 한 신상을 부어 만들 차로 내 손에서 이 은을 여호와께 거룩히 드리노라 그러므로 내가 이제 이 은을 네게 도로 돌리리라" },
+        { num: 4, text: "미가가 그 은을 어미에게 도로 주었으므로 어미가 그 은 이백을 취하여 은장색에게 주어 한 신상을 새기며 한 신상을 부어만들었더니 그 신상이 미가의 집에 있더라" },
+        { num: 5, text: "이 사람 미가에게 신당이 있으므로 또 에봇과 드라빔을 만들고 한 아들을 세워 제사장을 삼았더라" },
+        { num: 6, text: "그 때에는 이스라엘에 왕이 없으므로 사람마다 자기 소견에 옳은대로 행하였더라" },
+        { num: 7, text: "유다 가족에 속한 유다 베들레헴에 한 소년이 있으니 그는 레위인으로서 거기 우거하였더라" },
+        { num: 8, text: "이 사람이 거할 곳을 찾고자 하여 그 성읍 유다 베들레헴을 떠나서 행하다가 에브라임 산지로 가서 미가의 집에 이르매" },
+        { num: 9, text: "미가가 그에게 묻되 너는 어디서부터 오느뇨 그가 이르되 나는 유다 베들레헴의 레위인으로서 거할 곳을 찾으러 가노라" },
+        { num: 10, text: "미가가 그에게 이르되 네가 나와 함께 거하여 나를 위하여 아비와 제사장이 되라 내가 해마다 은 열과 의복 한벌과 식물을 주리라 하므로 레위인이 들어갔더니" },
+        { num: 11, text: "레위인이 그 사람과 함께 거하기를 만족히 여겼으니 이는 그 소년이 미가의 아들 중 하나 같이 됨이라" },
+        { num: 12, text: "미가가 레위인을 거룩히 구별하매 소년이 미가의 제사장이 되어 그 집에 거한지라" },
+        { num: 13, text: "이에 미가가 가로되 레위인이 내 제사장이 되었으니 이제 여호와께서 내게 복 주실 줄을 아노라 하니라" }
+      ].map(function (v) {
+        return {
+          num: v.num,
+          text: v.text,
+          ref: "사사기 17장 " + v.num + "절",
+          img: JOSH2_MEDIA + "images/judg17_v" + v.num + ".jpg",
+          audio: JOSH2_MEDIA + "audio/judg17_v" + v.num + ".mp3"
+        };
+      })
+    },
     ps23: {
       label: "시편 23편",
       verses: [
@@ -11065,7 +11091,7 @@
     }
   };
 
-  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "josh16", "josh17", "josh18", "josh19", "josh20", "josh21", "josh22", "josh23", "josh24", "judg1", "judg2", "judg3", "judg4", "judg5", "judg6", "judg7", "judg8", "judg9", "judg10", "judg11", "judg12", "judg13", "judg14", "judg15", "judg16", "ps23"];
+  const BOOK_ORDER = ["gen1", "gen2", "gen3", "gen4", "gen5", "gen6", "gen7", "gen8", "gen9", "gen10", "gen11", "gen12", "gen13", "gen14", "gen15", "gen16", "gen17", "gen18", "gen19", "gen20", "gen21", "gen22", "gen23", "gen24", "gen25", "gen26", "gen27", "gen28", "gen29", "gen30", "gen31", "gen32", "gen33", "gen34", "gen35", "gen36", "gen37", "gen38", "gen39", "gen40", "gen41", "gen42", "gen43", "gen44", "gen45", "gen46", "gen47", "gen48", "gen49", "gen50", "ex01", "ex02", "ex03", "ex04", "ex05", "ex06", "ex07", "ex08", "ex09", "ex10", "ex11", "ex12", "ex13", "ex14", "ex15", "ex16", "ex17", "ex18", "ex19", "ex20", "ex21", "ex22", "ex23", "ex24", "ex25", "ex26", "ex27", "ex28", "ex29", "ex30", "ex31", "ex32", "ex33", "ex34", "ex35", "ex36", "ex37", "ex38", "ex39", "ex40", "lev01", "lev02", "lev03", "lev04", "lev05", "lev06", "lev07", "lev08", "lev09", "lev10", "lev11", "lev12", "lev13", "lev14", "lev15", "lev16", "lev17", "lev18", "lev19", "lev20", "lev21", "lev22", "lev23", "lev24", "lev25", "lev26", "lev27", "num01", "num02", "num03", "num04", "num05", "num06", "num07", "num08", "num09", "num10", "num11", "num12", "num13", "num14", "num15", "num16", "num17", "num18", "num19", "num20", "num21", "num22", "num23", "num24", "num25", "num26", "num27", "num28", "num29", "num30", "num31", "num32", "num33", "num34", "num35", "num36", "deut1", "deut2", "deut3", "deut4", "deut5", "deut6", "deut7", "deut8", "deut9", "deut10", "deut11", "deut12", "deut13", "deut14", "deut15", "deut16", "deut17", "deut18", "deut19", "deut20", "deut21", "deut22", "deut23", "deut24", "deut25", "deut26", "deut27", "deut28", "deut29", "deut30", "deut31", "deut32", "deut33", "deut34", "josh01", "josh02", "josh03", "josh04", "josh05", "josh06", "josh07", "josh08", "josh09", "josh10", "josh11", "josh12", "josh13", "josh14", "josh15", "josh16", "josh17", "josh18", "josh19", "josh20", "josh21", "josh22", "josh23", "josh24", "judg1", "judg2", "judg3", "judg4", "judg5", "judg6", "judg7", "judg8", "judg9", "judg10", "judg11", "judg12", "judg13", "judg14", "judg15", "judg16", "judg17", "ps23"];
 
   /* 저장 키: 어른용(말씀극장)과 겹치지 않는 kids_* */
   const KEY = { book: "kids_book", verse: "kids_verse_", size: "kids_size", theme: "kids_theme" };
@@ -11831,6 +11857,7 @@
     if (bi === 6 && ci === 13) return "judg14";
     if (bi === 6 && ci === 14) return "judg15";
     if (bi === 6 && ci === 15) return "judg16";
+    if (bi === 6 && ci === 16) return "judg17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
@@ -12374,6 +12401,7 @@
     judg14: { bi: 6, ci: 13, bookName: "사사기", chapLabel: "14장", sub: "20절" },
     judg15: { bi: 6, ci: 14, bookName: "사사기", chapLabel: "15장", sub: "20절" },
     judg16: { bi: 6, ci: 15, bookName: "사사기", chapLabel: "16장", sub: "31절" },
+    judg17: { bi: 6, ci: 16, bookName: "사사기", chapLabel: "17장", sub: "13절" },
     ps23: { bi: 18, ci: 22, bookName: "시편", chapLabel: "23편", sub: "6절" }
   };
   let curBook = "gen1";
@@ -12625,6 +12653,7 @@
     if (bi === 6 && ci === 13) return "judg14";
     if (bi === 6 && ci === 14) return "judg15";
     if (bi === 6 && ci === 15) return "judg16";
+    if (bi === 6 && ci === 16) return "judg17";
     if (bi === 18 && ci === 22) return "ps23";
     return null;
   }
